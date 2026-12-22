@@ -2,11 +2,6 @@
 
 Adds 15 firearms and launchers to SPT, most of them from the World War era, each with its own parts, presets and trader offers.
 
-**Author:** viniHNS
-**Version:** 1.0.0
-**SPT version:** 4.1.6
-**License:** MIT
-
 ---
 
 ## Weapons
