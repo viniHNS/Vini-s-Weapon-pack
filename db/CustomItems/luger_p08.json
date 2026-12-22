@@ -1,0 +1,225 @@
+{
+  "f675dd839b3db213cdb41796": {
+    "itemTplToClone": "5a7ae0c351dfba0017554310",
+    "parentId": "5447b5cf4bdc2d65278b4567",
+    "handbookParentId": "5b5f792486f77447ed5636b3",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "weapon_luger_p08_9x19_container.bundle",
+        "rcid": ""
+      },
+      "ExaminedByDefault": true,
+      "Slots": [
+        {
+          "_id": "eb919a984fb7f40f9e15b1e8",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_barrel",
+          "_parent": "f675dd839b3db213cdb41796",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "92a2fa1eacf914cb7d40fea5"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        },
+        {
+          "_id": "6e911c2937cd07d053026d99",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_magazine",
+          "_parent": "f675dd839b3db213cdb41796",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "2de136b8b0c61bfa73ac765b"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c394bdc2dae468b4577",
+          "_required": false
+        }
+      ],
+      "Chambers": [
+        {
+          "_id": "ec745c60783cc3be9bf77881",
+          "_mergeSlotWithChildren": false,
+          "_name": "patron_in_weapon",
+          "_parent": "f675dd839b3db213cdb41796",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5efb0da7a29a85116f6ea05f",
+                  "5c3df7d588a4501f290594e5",
+                  "58864a4f2459770fcc257101",
+                  "56d59d3ad2720bdb418b4577",
+                  "5c925fa22e221601da359b7b",
+                  "5a3c16fe86f77452b62de32a",
+                  "5efb0e16aeb21837e749c7ff",
+                  "5c0d56a986f774449d5de529",
+                  "64b7bbb74b75259c590fa897"
+                ]
+              }
+            ]
+          },
+          "_proto": "55d4af244bdc2d962f8b4571",
+          "_required": false
+        }
+      ],
+      "Weight": 0.7,
+      "Width": 2,
+      "Height": 1,
+      "Ergonomics": 95,
+      "RecoilForceUp": 300,
+      "RecoilForceBack": 245,
+      "RecolDispersion": 8,
+      "CameraSnap": 5,
+      "DeviationMax": 11,
+      "BaseMalfunctionChance": 0.3,
+      "ammoCaliber": "Caliber9x19PARA",
+      "defAmmo": "64b7bbb74b75259c590fa897",
+      "defMagType": "2de136b8b0c61bfa73ac765b",
+      "bFirerate": 30,
+      "weapFireType": [
+        "single"
+      ],
+      "RarityPvE": "Rare"
+    },
+    "fleaPriceRoubles": 13000,
+    "handbookPriceRoubles": 13000,
+    "addtoTraders": false,
+    "addtoSecureFilters": false,
+    "locales": {
+      "en": {
+        "name": "Luger P08 9x19 pistol",
+        "shortName": "P08",
+        "description": "A German 9x19 Parabellum semi-automatic pistol designed by Georg Luger and adopted by the German Army in 1908. Its toggle-lock action, which folds upward at the knee with each shot, and its steeply raked grip give it a unique look and a natural point of aim. It served through both World Wars and became one of the most recognizable handguns of the 20th century. Its tight tolerances make it less forgiving of dirt and weak ammunition than modern pistols."
+      },
+      "po": {
+        "name": "Pistola Luger P08 9x19",
+        "shortName": "P08",
+        "description": "Pistola semiautomática alemã em 9x19 Parabellum, projetada por Georg Luger e adotada pelo Exército alemão em 1908. O mecanismo de articulação, que se dobra para cima no joelho a cada disparo, e o punho bem inclinado lhe dão uma aparência única e uma pontaria natural. Serviu nas duas Guerras Mundiais e se tornou uma das pistolas mais reconhecíveis do século XX. As tolerâncias justas a tornam menos tolerante a sujeira e munição fraca do que as pistolas modernas."
+      },
+      "ru": {
+        "name": "Пистолет Luger P08 9x19",
+        "shortName": "P08",
+        "description": "Немецкий самозарядный пистолет под патрон 9x19 Parabellum, разработанный Георгом Люгером и принятый на вооружение германской армией в 1908 году. Затвор с рычажным запиранием, складывающийся вверх при каждом выстреле, и сильно наклонённая рукоять придают ему уникальный облик и естественное прицеливание. Состоял на службе в обеих мировых войнах и стал одним из самых узнаваемых пистолетов XX века. Из-за малых допусков он хуже переносит грязь и слабые патроны, чем современные пистолеты."
+      }
+    }
+  },
+  "92a2fa1eacf914cb7d40fea5": {
+    "itemTplToClone": "5a6b5f868dc32e000a311389",
+    "parentId": "555ef6e44bdc2de9068b457e",
+    "handbookParentId": "5b5f75c686f774094242f19f",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "barrel_luger_p08_100mm_9x19.bundle",
+        "rcid": ""
+      },
+      "ExaminedByDefault": true,
+      "Slots": [],
+      "Weight": 0.1,
+      "Width": 1,
+      "Height": 1,
+      "Ergonomics": -3,
+      "Recoil": -2,
+      "Velocity": -3.5,
+      "CenterOfImpact": 0.3,
+      "DeviationMax": 11
+    },
+    "fleaPriceRoubles": 2800,
+    "handbookPriceRoubles": 2800,
+    "addtoTraders": false,
+    "addtoSecureFilters": false,
+    "locales": {
+      "en": {
+        "name": "Luger P08 9x19 100mm barrel",
+        "shortName": "P08 100mm",
+        "description": "A standard 100mm (4-inch) barrel for the Luger P08 pistol."
+      },
+      "po": {
+        "name": "Cano de 100 mm 9x19 para Luger P08",
+        "shortName": "P08 100mm",
+        "description": "Cano padrão de 100 mm (4 polegadas) para a pistola Luger P08."
+      },
+      "ru": {
+        "name": "Ствол 100мм для Luger P08 9x19",
+        "shortName": "P08 100мм",
+        "description": "Стандартный ствол длиной 100мм (4 дюйма) для пистолета Luger P08."
+      }
+    }
+  },
+  "2de136b8b0c61bfa73ac765b": {
+    "itemTplToClone": "5a718b548dc32e000d46d262",
+    "parentId": "5448bc234bdc2d3c308b4569",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "mag_luger_p08_9x19_8.bundle",
+        "rcid": ""
+      },
+      "ExaminedByDefault": true,
+      "Cartridges": [
+        {
+          "_id": "e1d99a35dcc35099bdf999f7",
+          "_max_count": 8,
+          "_name": "cartridges",
+          "_parent": "2de136b8b0c61bfa73ac765b",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5efb0da7a29a85116f6ea05f",
+                  "5c3df7d588a4501f290594e5",
+                  "58864a4f2459770fcc257101",
+                  "56d59d3ad2720bdb418b4577",
+                  "5c925fa22e221601da359b7b",
+                  "5a3c16fe86f77452b62de32a",
+                  "5efb0e16aeb21837e749c7ff",
+                  "5c0d56a986f774449d5de529",
+                  "64b7bbb74b75259c590fa897"
+                ]
+              }
+            ]
+          },
+          "_proto": "5748538b2459770af276a261"
+        }
+      ],
+      "Weight": 0.07,
+      "Ergonomics": 0,
+      "LoadUnloadModifier": 0,
+      "CheckTimeModifier": -10,
+      "MalfunctionChance": 0.1,
+      "magAnimationIndex": 0
+    },
+    "fleaPriceRoubles": 2200,
+    "handbookPriceRoubles": 2200,
+    "addtoTraders": false,
+    "addtoSecureFilters": false,
+    "locales": {
+      "en": {
+        "name": "Luger P08 9x19 8-round magazine",
+        "shortName": "P08 8",
+        "description": "A single-stack 8-round magazine for the Luger P08 pistol, with a follower button on the side to ease loading."
+      },
+      "po": {
+        "name": "Carregador de 8 cartuchos 9x19 para Luger P08",
+        "shortName": "P08 8",
+        "description": "Carregador de fila simples com 8 cartuchos para a pistola Luger P08, com um botão lateral no transportador que facilita o municiamento."
+      },
+      "ru": {
+        "name": "Магазин на 8 патронов 9x19 для Luger P08",
+        "shortName": "P08 8",
+        "description": "Однорядный магазин на 8 патронов для пистолета Luger P08 с боковой кнопкой подавателя, облегчающей снаряжение."
+      }
+    }
+  }
+}

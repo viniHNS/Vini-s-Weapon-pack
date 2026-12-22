@@ -1,0 +1,43 @@
+{
+  "69f3ae25f690a1cb070c5ad1": {
+    "_id": "69f3ae25f690a1cb070c5ad1",
+    "_type": "Preset",
+    "_changeWeaponName": false,
+    "_name": "Winchester Model 1897 Default",
+    "_parent": "6961dd07b4119fe0930e133e",
+    "_items": [
+      {
+        "_id": "6961dd07b4119fe0930e133e",
+        "_tpl": "69c09d3a3b0e8d1cab353991",
+        "upd": {
+          "Repairable": {
+            "Durability": 100,
+            "MaxDurability": 100
+          },
+          "FireMode": {
+            "FireMode": "fullauto"
+          }
+        }
+      },
+      {
+        "_id": "696ccaa1da3c70d4c1bd560d",
+        "_tpl": "6928ad66a3936738afb0ef04",
+        "parentId": "6961dd07b4119fe0930e133e",
+        "slotId": "mod_barrel"
+      },
+      {
+        "_id": "69012b1c0c50b44af45181ab",
+        "_tpl": "6995f7f0bc893ca39cd45bfe",
+        "parentId": "6961dd07b4119fe0930e133e",
+        "slotId": "mod_handguard"
+      },
+      {
+        "_id": "69f58b8883331e872a1ef531",
+        "_tpl": "69f6e72f09b099269829e84d",
+        "parentId": "6961dd07b4119fe0930e133e",
+        "slotId": "mod_magazine"
+      }
+    ],
+    "_encyclopedia": "69c09d3a3b0e8d1cab353991"
+  }
+}

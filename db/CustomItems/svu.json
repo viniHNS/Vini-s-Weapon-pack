@@ -1,0 +1,215 @@
+{
+  "3682121414bbe682d2aa32c7": {
+    "itemTplToClone": "5c46fbd72e2216398b5a8c9c",
+    "parentId": "5447b6194bdc2d67278b4567",
+    "handbookParentId": "5b5f791486f774093f2ed3be",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "assets/content/weapons/svu/weapon_tskib_svu_a_762x54_container.bundle",
+        "rcid": ""
+      },
+      "BackgroundColor": "black",
+      "Weight": 3.6,
+      "Width": 5,
+      "Height": 2,
+      "Ergonomics": 40,
+      "RecoilForceUp": 145,
+      "RecoilForceBack": 410,
+      "CenterOfImpact": 0.036,
+      "Velocity": -8.5,
+      "bFirerate": 650,
+      "weapFireType": [
+        "single",
+        "fullauto"
+      ],
+      "isBoltCatch": false,
+      "Foldable": false,
+      "FoldedSlot": "",
+      "ammoCaliber": "Caliber762x54R",
+      "defAmmo": "59e77a2386f7742ee578960a",
+      "Chambers": [
+        {
+          "_id": "465a5b8dcfc8558c67be6707",
+          "_mergeSlotWithChildren": false,
+          "_name": "patron_in_weapon",
+          "_parent": "3682121414bbe682d2aa32c7",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5e023d34e8a400319a28ed44",
+                  "5e023d48186a883be655e551",
+                  "5e023cf8186a883be655e54f",
+                  "59e77a2386f7742ee578960a",
+                  "5887431f2459777e1612938f",
+                  "560d61e84bdc2da74d8b4571",
+                  "64b8f7b5389d7ffd620ccba2",
+                  "64b8f7968532cf95ee0a0dbf",
+                  "64b8f7c241772715af0f9c3d"
+                ]
+              }
+            ]
+          },
+          "_proto": "55d4af244bdc2d962f8b4571",
+          "_required": false
+        }
+      ],
+      "Slots": [
+        {
+          "_id": "e6e6848551ff27eb62cc8c0c",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_magazine",
+          "_parent": "3682121414bbe682d2aa32c7",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5c471c442e221602b542a6f8",
+                  "5c88f24b2e22160bc12c69a6"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c394bdc2dae468b4577",
+          "_required": false
+        },
+        {
+          "_id": "f936fad6ee6360f8dd762c0b",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_mount_000",
+          "_parent": "3682121414bbe682d2aa32c7",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5947db3f86f77447880cf76f",
+                  "57486e672459770abd687134",
+                  "618a5d5852ecee1505530b2a",
+                  "5cf638cbd7f00c06595bc936",
+                  "5a7c74b3e899ef0014332c29",
+                  "591ee00d86f774592f7b841e",
+                  "5e569a2e56edd02abe09f280",
+                  "5d0a29ead7ad1a0026013f27",
+                  "618a75c9a3884f56c957ca1b",
+                  "57acb6222459771ec34b5cb0",
+                  "5c61a40d2e2216001403158d",
+                  "5c90c3622e221601da359851",
+                  "638db77630c4240f9e06f8b6",
+                  "63d114019e35b334d82302f7",
+                  "6544d4187c5457729210d277",
+                  "65f1b1176dbd6c5ba2082eed"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "77da8e43bf947edd00795b80",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_mount_002",
+          "_parent": "3682121414bbe682d2aa32c7",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6113d6c3290d254f5e6b27db",
+                  "5c82342f2e221644f31c060e",
+                  "576fd4ec2459777f0b518431",
+                  "5c82343a2e221644f31c0611",
+                  "5dff8db859400025ea5150d4"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "dd41190d2fed3e93beb2cda5",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_bipod",
+          "_parent": "3682121414bbe682d2aa32c7",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "75577b6b4ea64ceadf3a42e3"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        }
+      ],
+      "ConflictingItems": []
+    },
+    "locales": {
+      "en": {
+        "name": "SVU-A 7.62x54R sniper rifle",
+        "shortName": "SVU-A",
+        "description": "The SVU-A (Snayperskaya Vintovka Ukorochennaya Avtomaticheskaya - \"Shortened Sniper Rifle, Automatic\") is the select-fire version of the SVU, a bullpup rifle designed by L. V. Bondarev of TsKIB SOO, Tula, on the base of the Dragunov SVD action. Originally planned in the 70s as a compact sniper rifle for Soviet paratroopers, it was reworked in the 90s for Russian law enforcement units. The shortened barrel ends with a three-chamber muzzle device, the pistol grip sits near the center of gravity and the butt is fitted with a spring-loaded recoil plate. Takes 10-round SVD magazines. Chambered in 7.62x54R ammo."
+      },
+      "po": {
+        "name": "Fuzil de precisão SVU-A 7.62x54R",
+        "shortName": "SVU-A",
+        "description": "A SVU-A (Snayperskaya Vintovka Ukorochennaya Avtomaticheskaya, \"fuzil de precisão encurtado, automático\") é a versão de tiro seletivo da SVU, um fuzil bullpup projetado por L. V. Bondarev, do TsKIB SOO de Tula, sobre o mecanismo da Dragunov SVD. Planejada nos anos 70 como fuzil de precisão compacto para os paraquedistas soviéticos, foi retrabalhada nos anos 90 para as forças policiais russas. O cano encurtado termina num dispositivo de boca de três câmaras, o punho fica perto do centro de gravidade e a coronha tem uma soleira com mola. Usa carregadores de 10 tiros da SVD. Calibre 7.62x54R."
+      },
+      "ru": {
+        "name": "Снайперская винтовка СВУ-А 7.62x54R",
+        "shortName": "СВУ-А",
+        "description": "СВУ-А (Снайперская Винтовка Укороченная Автоматическая) - вариант винтовки СВУ с возможностью ведения автоматического огня, компоновки буллпап, созданный конструктором Л. В. Бондаревым в ЦКИБ СОО (Тула) на базе автоматики СВД. Разработка началась в 1970-х годах как компактная снайперская винтовка для советских десантников, а в 1990-х винтовка была переработана для нужд МВД России. Укороченный ствол оснащен трехкамерным дульным устройством, пистолетная рукоятка расположена около центра тяжести, а приклад снабжен подпружиненным затыльником. Использует стандартные 10-зарядные магазины от СВД. Под патрон 7.62x54ммR."
+      }
+    },
+    "fleaPriceRoubles": 160000,
+    "handbookPriceRoubles": 120000,
+    "addtoBots": false,
+    "addtoTraders": false,
+    "addtoSecureFilters": false
+  },
+  "75577b6b4ea64ceadf3a42e3": {
+    "itemTplToClone": "6513f037e06849f06c0957d7",
+    "parentId": "55818afb4bdc2dde698b456d",
+    "handbookParentId": "5b5f71c186f77409407a7ec0",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "assets/content/weapons/svu/bipod_tskib_svu_std.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.4,
+      "Ergonomics": -6,
+      "Width": 2,
+      "Height": 1
+    },
+    "locales": {
+      "en": {
+        "name": "SVU-AS folding bipod",
+        "shortName": "SVU-AS",
+        "description": "Folding bipod of the SVU rifle family, clamped under the handguard just behind the front sight. When not in use the legs fold back along the forend. Standard equipment of the SVU-AS."
+      },
+      "po": {
+        "name": "Bipé dobrável SVU-AS",
+        "shortName": "SVU-AS",
+        "description": "Bipé dobrável da família de fuzis SVU, preso sob o guarda-mão logo atrás da massa de mira. Fora de uso, as pernas dobram para trás ao longo do guarda-mão. Equipamento de série da SVU-AS."
+      },
+      "ru": {
+        "name": "Сошки СВУ-АС",
+        "shortName": "СВУ-АС",
+        "description": "Складные сошки для винтовок семейства СВУ, крепятся под цевьем сразу за мушкой. В походном положении ноги складываются назад вдоль цевья. Штатно устанавливаются на СВУ-АС."
+      }
+    },
+    "fleaPriceRoubles": 14000,
+    "handbookPriceRoubles": 9000,
+    "addtoBots": false,
+    "addtoTraders": false,
+    "addtoSecureFilters": false
+  }
+}

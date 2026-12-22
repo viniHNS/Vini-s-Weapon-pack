@@ -1,0 +1,90 @@
+{
+  "36fb61c6276622ac64761ed2": {
+    "itemTplToClone": "620109578d82e67e7911abf2",
+    "parentId": "5447b5cf4bdc2d65278b4567",
+    "handbookParentId": "5b5f792486f77447ed5636b3",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "assets/content/weapons/liberator/weapon_guide_lamp_fp45_liberator_1143x23_container.bundle",
+        "rcid": ""
+      },
+      "BackgroundColor": "black",
+      "Weight": 0.454,
+      "Width": 2,
+      "Height": 1,
+      "Ergonomics": 45,
+      "RecoilForceUp": 560,
+      "RecoilForceBack": 430,
+      "RecolDispersion": 25,
+      "CameraSnap": 8,
+      "CenterOfImpact": 1.2,
+      "Velocity": -6.0,
+      "DeviationMax": 15,
+      "DeviationCurve": 1.9,
+      "OperatingResource": 400,
+      "RepairCost": 20,
+      "IsFlareGun": false,
+      "IsOneOff": false,
+      "AdjustCollimatorsToTrajectory": false,
+      "weapClass": "pistol",
+      "weapUseType": "secondary",
+      "weapFireType": [
+        "single"
+      ],
+      "ReloadMode": "OnlyBarrel",
+      "isFastReload": false,
+      "CanSellOnRagfair": true,
+      "RarityPvE": "Common",
+      "ammoCaliber": "Caliber1143x23ACP",
+      "defAmmo": "5e81f423763d9f754677bf2e",
+      "Chambers": [
+        {
+          "_id": "4be52f92aa321f57eeaae727",
+          "_mergeSlotWithChildren": false,
+          "_name": "patron_in_weapon",
+          "_parent": "36fb61c6276622ac64761ed2",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5e81f423763d9f754677bf2e",
+                  "5efb0cabfb3e451d70735af5",
+                  "5efb0fc6aeb21837e749c801",
+                  "5efb0d4f4bc50b58e81710f3",
+                  "5ea2a8e200685063ec28c05a"
+                ]
+              }
+            ]
+          },
+          "_proto": "55d4af244bdc2d962f8b4571",
+          "_required": false
+        }
+      ],
+      "Slots": [],
+      "ConflictingItems": []
+    },
+    "locales": {
+      "en": {
+        "name": "FP-45 Liberator .45 ACP single-shot pistol",
+        "shortName": "Liberator",
+        "description": "A single-shot, smoothbore pistol stamped out of sheet steel by the Guide Lamp division of General Motors in 1942: about a million were made in eleven weeks at roughly two dollars each, meant to be air-dropped to resistance fighters in occupied territory. To load it you pull back and twist the cocking piece, slide the breech plate up, drop a .45 ACP round into the chamber and close everything again. The spent case was supposed to be pushed out with a wooden stick through the muzzle; most people just give the gun a hard shake. Short range, no rifling, heavy kick. A weapon to get a better weapon."
+      },
+      "po": {
+        "name": "Pistola de tiro único FP-45 Liberator .45 ACP",
+        "shortName": "Liberator",
+        "description": "Uma pistola de tiro único e alma lisa estampada em chapa de aço pela divisão Guide Lamp da General Motors em 1942: cerca de um milhão de unidades feitas em onze semanas, a uns dois dólares cada, para serem lançadas de avião à resistência em território ocupado. Para carregar, puxa-se e gira-se a peça de armar, levanta-se a placa da culatra, põe-se um cartucho .45 ACP na câmara e fecha-se tudo de novo. O estojo vazio deveria sair empurrado por um pedaço de madeira pelo cano; quase todo mundo só dá um tranco na arma. Alcance curto, sem raiamento, coice forte. Uma arma para conseguir uma arma melhor."
+      },
+      "ru": {
+        "name": "Однозарядный пистолет FP-45 Liberator .45 ACP",
+        "shortName": "Liberator",
+        "description": "Однозарядный гладкоствольный пистолет, штампованный из листовой стали подразделением Guide Lamp компании General Motors в 1942 году: около миллиона штук за одиннадцать недель, примерно по два доллара за штуку, для сброса с самолётов бойцам сопротивления на оккупированных территориях. Чтобы зарядить его, нужно оттянуть и повернуть взводной стержень, поднять затворную пластину, вложить патрон .45 ACP в патронник и всё закрыть. Гильзу полагалось выталкивать деревянной палочкой через ствол; почти все просто резко встряхивают пистолет. Малая дальность, без нарезов, сильная отдача. Оружие, чтобы добыть оружие получше."
+      }
+    },
+    "fleaPriceRoubles": 7000,
+    "handbookPriceRoubles": 6000,
+    "addtoBots": false,
+    "addtoTraders": false,
+    "addtoSecureFilters": false
+  }
+}

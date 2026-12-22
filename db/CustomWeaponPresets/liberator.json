@@ -1,0 +1,25 @@
+{
+  "203a1dcff94a4d4fd8722b23": {
+    "_id": "203a1dcff94a4d4fd8722b23",
+    "_type": "Preset",
+    "_changeWeaponName": false,
+    "_name": "FP-45 Liberator Default",
+    "_parent": "23f765f9c9f220a82168e343",
+    "_items": [
+      {
+        "_id": "23f765f9c9f220a82168e343",
+        "_tpl": "36fb61c6276622ac64761ed2",
+        "upd": {
+          "Repairable": {
+            "Durability": 100,
+            "MaxDurability": 100
+          },
+          "FireMode": {
+            "FireMode": "single"
+          }
+        }
+      }
+    ],
+    "_encyclopedia": "36fb61c6276622ac64761ed2"
+  }
+}

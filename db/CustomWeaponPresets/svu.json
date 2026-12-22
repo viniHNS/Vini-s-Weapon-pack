@@ -1,0 +1,31 @@
+{
+  "966cd76efa85d4faa0d79a20": {
+    "_id": "966cd76efa85d4faa0d79a20",
+    "_type": "Preset",
+    "_changeWeaponName": false,
+    "_name": "SVU-A Default",
+    "_parent": "13a068ff3da7fadd2d304d77",
+    "_items": [
+      {
+        "_id": "13a068ff3da7fadd2d304d77",
+        "_tpl": "3682121414bbe682d2aa32c7",
+        "upd": {
+          "Repairable": {
+            "Durability": 100,
+            "MaxDurability": 100
+          },
+          "FireMode": {
+            "FireMode": "single"
+          }
+        }
+      },
+      {
+        "_id": "47d2d197f7a0a745504ce9fd",
+        "_tpl": "5c471c442e221602b542a6f8",
+        "parentId": "13a068ff3da7fadd2d304d77",
+        "slotId": "mod_magazine"
+      }
+    ],
+    "_encyclopedia": "3682121414bbe682d2aa32c7"
+  }
+}

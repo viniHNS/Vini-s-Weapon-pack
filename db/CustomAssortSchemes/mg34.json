@@ -1,0 +1,86 @@
+{
+  "54cb50c76803fa8b248b4571": {
+    "items": [
+      {
+        "_id": "bc4025f646f4af89a4bd8881",
+        "_tpl": "d23eef7baf4f6b19cb59e117",
+        "parentId": "hideout",
+        "slotId": "hideout",
+        "upd": {
+          "StackObjectsCount": 999999,
+          "UnlimitedCount": true,
+          "Repairable": {
+            "Durability": 100,
+            "MaxDurability": 100
+          },
+          "FireMode": {
+            "FireMode": "fullauto"
+          }
+        }
+      },
+      {
+        "_id": "d33d5e71231b61684162cec4",
+        "_tpl": "eb6cf73da0c6e1cf4a5eed1d",
+        "parentId": "bc4025f646f4af89a4bd8881",
+        "slotId": "mod_magazine"
+      },
+      {
+        "_id": "669e326850be7b2fdc8d1251",
+        "_tpl": "8f5f172410f7a7c74e08ca0e",
+        "parentId": "bc4025f646f4af89a4bd8881",
+        "slotId": "mod_muzzle"
+      },
+      {
+        "_id": "15ba36c240aaac6ce65a4279",
+        "_tpl": "eb6cf73da0c6e1cf4a5eed1d",
+        "parentId": "hideout",
+        "slotId": "hideout",
+        "upd": {
+          "StackObjectsCount": 999999,
+          "UnlimitedCount": true
+        }
+      },
+      {
+        "_id": "3014bea8f14331ff90d31448",
+        "_tpl": "8f5f172410f7a7c74e08ca0e",
+        "parentId": "hideout",
+        "slotId": "hideout",
+        "upd": {
+          "StackObjectsCount": 999999,
+          "UnlimitedCount": true
+        }
+      }
+    ],
+    "barter_scheme": {
+      "bc4025f646f4af89a4bd8881": [
+        [
+          {
+            "count": 136500,
+            "_tpl": "5449016a4bdc2d6f028b456f"
+          }
+        ]
+      ],
+      "15ba36c240aaac6ce65a4279": [
+        [
+          {
+            "count": 12000,
+            "_tpl": "5449016a4bdc2d6f028b456f"
+          }
+        ]
+      ],
+      "3014bea8f14331ff90d31448": [
+        [
+          {
+            "count": 4500,
+            "_tpl": "5449016a4bdc2d6f028b456f"
+          }
+        ]
+      ]
+    },
+    "loyal_level_items": {
+      "bc4025f646f4af89a4bd8881": 3,
+      "15ba36c240aaac6ce65a4279": 3,
+      "3014bea8f14331ff90d31448": 3
+    }
+  }
+}

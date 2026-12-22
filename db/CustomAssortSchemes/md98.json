@@ -1,0 +1,79 @@
+{
+  "54cb50c76803fa8b248b4571": {
+    "items": [
+      {
+        "_id": "aa87d4e6d6c0dafb62b6a011",
+        "_tpl": "475d31e4cee9c98fa6bd5221",
+        "parentId": "hideout",
+        "slotId": "hideout",
+        "upd": {
+          "StackObjectsCount": 999999,
+          "UnlimitedCount": true,
+          "Repairable": {
+            "Durability": 100,
+            "MaxDurability": 100
+          },
+          "FireMode": {
+            "FireMode": "single"
+          }
+        }
+      },
+      {
+        "_id": "640f5877e3706f81385b4944",
+        "_tpl": "50fd08faa838eda3c9b60434",
+        "parentId": "aa87d4e6d6c0dafb62b6a011",
+        "slotId": "mod_magazine"
+      },
+      {
+        "_id": "e66eff07ce7bb47e450ef8b5",
+        "_tpl": "5a17fc70fcdbcb0176308b3d",
+        "parentId": "aa87d4e6d6c0dafb62b6a011",
+        "slotId": "mod_pistol_grip"
+      },
+      {
+        "_id": "e7a9a4466bd13c776b73d39f",
+        "_tpl": "5aba62f8d8ce87001943946b",
+        "parentId": "aa87d4e6d6c0dafb62b6a011",
+        "slotId": "mod_sight_front"
+      },
+      {
+        "_id": "249951907253981872e3e11b",
+        "_tpl": "5aba637ad8ce87001773e17f",
+        "parentId": "aa87d4e6d6c0dafb62b6a011",
+        "slotId": "mod_sight_rear"
+      },
+      {
+        "_id": "d2949f89aa79883dec4c4929",
+        "_tpl": "50fd08faa838eda3c9b60434",
+        "parentId": "hideout",
+        "slotId": "hideout",
+        "upd": {
+          "StackObjectsCount": 999999,
+          "UnlimitedCount": true
+        }
+      }
+    ],
+    "barter_scheme": {
+      "aa87d4e6d6c0dafb62b6a011": [
+        [
+          {
+            "count": 19000,
+            "_tpl": "5449016a4bdc2d6f028b456f"
+          }
+        ]
+      ],
+      "d2949f89aa79883dec4c4929": [
+        [
+          {
+            "count": 1100,
+            "_tpl": "5449016a4bdc2d6f028b456f"
+          }
+        ]
+      ]
+    },
+    "loyal_level_items": {
+      "aa87d4e6d6c0dafb62b6a011": 2,
+      "d2949f89aa79883dec4c4929": 1
+    }
+  }
+}

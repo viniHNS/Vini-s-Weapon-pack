@@ -1,0 +1,331 @@
+{
+  "69c09d3a3b0e8d1cab353991": {
+    "itemTplToClone": "5a7828548dc32e5a9c28b516",
+    "parentId": "5447b6094bdc2dc3278b4567",
+    "handbookParentId": "5b5f794b86f77409407a7f92",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "assets/content/weapons/m1897/weapon_winchester_m1897_12g_container.bundle",
+        "rcid": ""
+      },
+      "BackgroundColor": "black",
+      "Weight": 3.63,
+      "Width": 5,
+      "Height": 1,
+      "Ergonomics": 46,
+      "RecoilForceUp": 385,
+      "RecoilForceBack": 490,
+      "RecoilCamera": 0.06,
+      "CameraSnap": 2.6,
+      "CenterOfImpact": 0.38,
+      "ShotgunDispersion": 1,
+      "shotgunDispersion": 1,
+      "IronSightRange": 25,
+      "SightingRange": 100,
+      "SingleFireRate": 450,
+      "bFirerate": 96,
+      "BoltAction": false,
+      "BaseMalfunctionChance": 0.24,
+      "OperatingResource": 3400,
+      "RepairCost": 72,
+      "weapClass": "shotgun",
+      "weapUseType": "primary",
+      "weapFireType": [
+        "fullauto"
+      ],
+      "ReloadMode": "InternalMagazine",
+      "isBoltCatch": false,
+      "isChamberLoad": true,
+      "CanUnloadAmmoByPlayer": true,
+      "CanSellOnRagfair": true,
+      "RarityPvE": "Rare",
+      "ammoCaliber": "Caliber12g",
+      "defAmmo": "560d5e524bdc2d25448b4571",
+      "defMagType": "69f6e72f09b099269829e84d",
+      "Chambers": [
+        {
+          "_id": "695174525e3d19f6198e5bf9",
+          "_mergeSlotWithChildren": false,
+          "_name": "patron_in_weapon",
+          "_parent": "69c09d3a3b0e8d1cab353991",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "560d5e524bdc2d25448b4571",
+                  "5d6e6772a4b936088465b17c",
+                  "5d6e67fba4b9361bc73bc779",
+                  "5d6e6806a4b936088465b17e",
+                  "5d6e68dea4b9361bcc29e659",
+                  "5d6e6911a4b9361bd5780d52",
+                  "5c0d591486f7744c505b416f",
+                  "58820d1224597753c90aeb13",
+                  "5d6e68c4a4b9361b93413f79",
+                  "5d6e68a8a4b9360b6c0d54e2",
+                  "5d6e68e6a4b9361c140bcfe0",
+                  "5d6e6869a4b9361c140bcfde",
+                  "5d6e68b3a4b9361bca7e50b5",
+                  "5d6e6891a4b9361bd473feea",
+                  "5d6e689ca4b9361bc8618956",
+                  "5d6e68d1a4b93622fe60e845",
+                  "64b8ee384b75259c590fa89b"
+                ]
+              }
+            ]
+          },
+          "_proto": "55d4af244bdc2d962f8b4571",
+          "_required": false
+        }
+      ],
+      "Slots": [
+        {
+          "_id": "69ea7714c0e99440227ca744",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_barrel",
+          "_parent": "69c09d3a3b0e8d1cab353991",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6928ad66a3936738afb0ef04"
+                ],
+                "Shift": 0,
+                "locked": true
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        },
+        {
+          "_id": "697e1ef949e90ad042b8088e",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_handguard",
+          "_parent": "69c09d3a3b0e8d1cab353991",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "6995f7f0bc893ca39cd45bfe"
+                ],
+                "Shift": 0,
+                "locked": true
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        },
+        {
+          "_id": "693b9933fb70d91e7b9a853f",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_magazine",
+          "_parent": "69c09d3a3b0e8d1cab353991",
+          "_props": {
+            "filters": [
+              {
+                "AnimationIndex": -1,
+                "Filter": [
+                  "69f6e72f09b099269829e84d"
+                ],
+                "locked": true
+              }
+            ]
+          },
+          "_proto": "55d30c394bdc2dae468b4577",
+          "_required": true
+        }
+      ],
+      "ConflictingItems": []
+    },
+    "locales": {
+      "en": {
+        "name": "Winchester Model 1897 12ga pump-action shotgun",
+        "shortName": "M1897",
+        "description": "The Winchester Model 1897 is a pump-action shotgun with an external hammer and tubular magazine, designed by John Browning and produced by the Winchester Repeating Arms Company. Widely used by the US military in World War I and World War II in its \"Trench Gun\" configuration, fitted with a perforated barrel heatshield, bayonet lug, and lacking a trigger disconnector — allowing rapid slam-fire as long as the trigger is held down."
+      },
+      "po": {
+        "name": "Espingarda pump-action Winchester Model 1897 12ga",
+        "shortName": "M1897",
+        "description": "A Winchester Model 1897 é uma espingarda pump-action com cão externo e carregador tubular, projetada por John Browning e fabricada pela Winchester Repeating Arms Company. Amplamente usada pelas forças armadas dos EUA na Primeira e na Segunda Guerra Mundial na configuração \"Trench Gun\", equipada com protetor térmico perfurado no cano, encaixe de baioneta e sem desconector de gatilho — permitindo disparo contínuo (slam-fire) ao manter o gatilho pressionado durante o ciclo."
+      },
+      "ru": {
+        "name": "Помповое ружьё Winchester Model 1897 12 кал.",
+        "shortName": "M1897",
+        "description": "Winchester Model 1897 — помповое ружьё с внешним курком и подствольным трубчатым магазином, разработанное Джоном Браунингом и выпускавшееся компанией Winchester Repeating Arms Company. Широко применялось армией США в Первой и Второй мировых войнах в исполнении «Trench Gun» с перфорированным кожухом ствола, креплением для штыка и без разобщителя спуска, что позволяло вести быструю стрельбу (slam-fire) при удержании спускового крючка."
+      }
+    },
+    "fleaPriceRoubles": 48000,
+    "handbookPriceRoubles": 38000,
+    "addtoInventorySlots": [
+      "FirstPrimaryWeapon",
+      "SecondPrimaryWeapon"
+    ],
+    "addtoBots": false,
+    "addtoTraders": false,
+    "addtoSecureFilters": false
+  },
+  "6928ad66a3936738afb0ef04": {
+    "itemTplToClone": "5a787f7ac5856700177af660",
+    "parentId": "555ef6e44bdc2de9068b457e",
+    "handbookParentId": "5b5f75c686f774094242f19f",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "assets/content/items/mods/barrels/barrel_m1897_20in.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.0,
+      "Ergonomics": 0,
+      "Recoil": 0,
+      "Width": 3,
+      "Height": 1,
+      "ExtraSizeLeft": 0,
+      "CenterOfImpact": 0.5,
+      "ShotgunDispersion": 1.4,
+      "Velocity": 0,
+      "Slots": [],
+      "ConflictingItems": [],
+      "CanSellOnRagfair": false
+    },
+    "locales": {
+      "en": {
+        "name": "M1897 12ga 20 inch Trench Gun barrel",
+        "shortName": "M1897 20\"",
+        "description": "Standard 20 inch (508mm) cylinder-bore barrel for the Winchester Model 1897 Trench Gun, fitted with a perforated steel heatshield, bayonet lug, and brass bead front sight."
+      },
+      "po": {
+        "name": "Cano Trench Gun 20 pol. 12ga da M1897",
+        "shortName": "M1897 20\"",
+        "description": "Cano padrão de 20 polegadas (508 mm) de alma cilíndrica da Winchester Model 1897 Trench Gun, equipado com protetor térmico de aço perfurado, encaixe de baioneta e massa de mira em latão."
+      },
+      "ru": {
+        "name": "Ствол 20 дюймов Trench Gun 12 кал. для M1897",
+        "shortName": "M1897 20\"",
+        "description": "Штатный 20-дюймовый (508 мм) ствол со сверловкой цилиндр для Winchester Model 1897 Trench Gun, оснащённый перфорированным стальным кожухом, креплением для штыка и латунной мушкой."
+      }
+    },
+    "fleaPriceRoubles": 1000,
+    "handbookPriceRoubles": 1000,
+    "addtoBots": false,
+    "addtoTraders": false,
+    "addtoSecureFilters": false
+  },
+  "6995f7f0bc893ca39cd45bfe": {
+    "itemTplToClone": "5a788089c5856700142fdd9c",
+    "parentId": "55818a104bdc2db9688b4569",
+    "handbookParentId": "5b5f75e486f77447ec5d7712",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "assets/content/items/mods/handguards/handguard_m1897_wood.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.0,
+      "Ergonomics": 0,
+      "Recoil": 0,
+      "Width": 2,
+      "Height": 1,
+      "Slots": [],
+      "ConflictingItems": [],
+      "CanSellOnRagfair": false
+    },
+    "locales": {
+      "en": {
+        "name": "M1897 wooden ribbed forend",
+        "shortName": "M1897 forend",
+        "description": "Standard ribbed American walnut pump forend and action slide bar for the Winchester Model 1897 shotgun."
+      },
+      "po": {
+        "name": "Telha de madeira estriada da M1897",
+        "shortName": "Telha M1897",
+        "description": "Telha pump padrão de nogueira americana estriada com haste de ação para a espingarda Winchester Model 1897."
+      },
+      "ru": {
+        "name": "Деревянное рифлёное цевьё для M1897",
+        "shortName": "Цевьё M1897",
+        "description": "Штатное рифлёное цевьё из американского ореха с тягой затвора для ружья Winchester Model 1897."
+      }
+    },
+    "fleaPriceRoubles": 1000,
+    "handbookPriceRoubles": 1000,
+    "addtoBots": false,
+    "addtoTraders": false,
+    "addtoSecureFilters": false
+  },
+  "69f6e72f09b099269829e84d": {
+    "itemTplToClone": "5a7882dcc5856700177af662",
+    "parentId": "5448bc234bdc2d3c308b4569",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "assets/content/items/mods/magazines/mag_m1897_12g_5.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.0,
+      "Ergonomics": 0,
+      "Width": 1,
+      "Height": 1,
+      "ExtraSizeLeft": 0,
+      "CanSellOnRagfair": false,
+      "Cartridges": [
+        {
+          "_id": "69c85b5eda1ff9f67236e803",
+          "_max_count": 5,
+          "_name": "cartridges",
+          "_parent": "69f6e72f09b099269829e84d",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "560d5e524bdc2d25448b4571",
+                  "5d6e6772a4b936088465b17c",
+                  "5d6e67fba4b9361bc73bc779",
+                  "5d6e6806a4b936088465b17e",
+                  "5d6e68dea4b9361bcc29e659",
+                  "5d6e6911a4b9361bd5780d52",
+                  "5c0d591486f7744c505b416f",
+                  "58820d1224597753c90aeb13",
+                  "5d6e68c4a4b9361b93413f79",
+                  "5d6e68a8a4b9360b6c0d54e2",
+                  "5d6e68e6a4b9361c140bcfe0",
+                  "5d6e6869a4b9361c140bcfde",
+                  "5d6e68b3a4b9361bca7e50b5",
+                  "5d6e6891a4b9361bd473feea",
+                  "5d6e689ca4b9361bc8618956",
+                  "5d6e68d1a4b93622fe60e845",
+                  "64b8ee384b75259c590fa89b"
+                ]
+              }
+            ]
+          },
+          "_proto": "5748538b2459770af276a261"
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "M1897 12ga 5-shell tubular magazine",
+        "shortName": "M1897x5",
+        "description": "Standard 5-shell underbarrel tubular magazine for the Winchester Model 1897 12ga shotgun."
+      },
+      "po": {
+        "name": "Carregador tubular de 5 cartuchos 12ga da M1897",
+        "shortName": "M1897x5",
+        "description": "Carregador tubular padrão de 5 cartuchos sob o cano da espingarda Winchester Model 1897 12ga."
+      },
+      "ru": {
+        "name": "Подствольный магазин M1897 12 кал. на 5 патронов",
+        "shortName": "M1897x5",
+        "description": "Штатный подствольный трубчатый магазин на 5 патронов 12 калибра для ружья Winchester Model 1897."
+      }
+    },
+    "fleaPriceRoubles": 1000,
+    "handbookPriceRoubles": 1000,
+    "addtoBots": false,
+    "addtoTraders": false,
+    "addtoSecureFilters": false
+  }
+}

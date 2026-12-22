@@ -1,0 +1,31 @@
+{
+  "7dcc0f2de74481735d0ae2ab": {
+    "_id": "7dcc0f2de74481735d0ae2ab",
+    "_type": "Preset",
+    "_changeWeaponName": false,
+    "_name": "M1 Garand Default",
+    "_parent": "cb5a23a4cd8132e03f279740",
+    "_items": [
+      {
+        "_id": "cb5a23a4cd8132e03f279740",
+        "_tpl": "faec7bebaa64bf8f5ff33dfb",
+        "upd": {
+          "Repairable": {
+            "Durability": 100,
+            "MaxDurability": 100
+          },
+          "FireMode": {
+            "FireMode": "single"
+          }
+        }
+      },
+      {
+        "_id": "5bb342ea1828651b0132435d",
+        "_tpl": "44f04a83ba37f6ce03afe8c5",
+        "parentId": "cb5a23a4cd8132e03f279740",
+        "slotId": "mod_magazine"
+      }
+    ],
+    "_encyclopedia": "faec7bebaa64bf8f5ff33dfb"
+  }
+}

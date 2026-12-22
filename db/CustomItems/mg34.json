@@ -1,0 +1,298 @@
+{
+  "d23eef7baf4f6b19cb59e117": {
+    "itemTplToClone": "65fb023261d5829b2d090755",
+    "parentId": "5447bed64bdc2d97278b4568",
+    "handbookParentId": "5b5f79a486f77409407a7f94",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "weapon_mg34_762x51_container.bundle",
+        "rcid": ""
+      },
+      "ExaminedByDefault": true,
+      "Slots": [
+        {
+          "_id": "30ec0b569da779ccd5712c33",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_magazine",
+          "_parent": "d23eef7baf4f6b19cb59e117",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "eb6cf73da0c6e1cf4a5eed1d"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c394bdc2dae468b4577",
+          "_required": false
+        },
+        {
+          "_id": "0506533559d7432ef87c0db5",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_muzzle",
+          "_parent": "d23eef7baf4f6b19cb59e117",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "8f5f172410f7a7c74e08ca0e",
+                  "5b7d693d5acfc43bca706a3d",
+                  "6065c6e7132d4d12c81fd8e1",
+                  "5dcbe965e4ed22586443a79d",
+                  "5d026791d7ad1a04a067ea63",
+                  "5dfa3cd1b33c0951220c079b",
+                  "6130c43c67085e45ef1405a1",
+                  "5cdd7685d7f00c000f260ed2",
+                  "5c878e9d2e2216000f201903",
+                  "5d02677ad7ad1a04a15c0f95",
+                  "5bbdb8bdd4351e4502011460",
+                  "607ffb988900dc2d9a55b6e4",
+                  "612e0e3c290d254f5e6b291d",
+                  "5d443f8fa4b93678dd4a01aa",
+                  "628a66b41d5e41750e314f34",
+                  "6601281fc752a02bbe05e696",
+                  "6642f63667f5cb56a00662eb"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "12d809db2c5998f6902be32b",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_scope",
+          "_parent": "d23eef7baf4f6b19cb59e117",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "57ac965c24597706be5f975c",
+                  "57aca93d2459771f2c7e26db",
+                  "544a3f024bdc2d1d388b4568",
+                  "544a3a774bdc2d3a388b4567",
+                  "5d2dc3e548f035404a1a4798",
+                  "57adff4f24597737f373b6e6",
+                  "5c0517910db83400232ffee5",
+                  "591c4efa86f7741030027726",
+                  "570fd79bd2720bc7458b4583",
+                  "570fd6c2d2720bc6458b457f",
+                  "558022b54bdc2dac148b458d",
+                  "5c07dd120db834001c39092d",
+                  "5c0a2cec0db834001b7ce47d",
+                  "58491f3324597764bc48fa02",
+                  "584924ec24597768f12ae244",
+                  "5b30b0dc5acfc400153b7124",
+                  "6165ac8c290d254f5e6b2f6c",
+                  "60a23797a37c940de7062d02",
+                  "5d2da1e948f035477b1ce2ba",
+                  "5c0505e00db834001b735073",
+                  "609a63b6e2ff132951242d09",
+                  "584984812459776a704a82a6",
+                  "59f9d81586f7744c7506ee62",
+                  "570fd721d2720bc5458b4596",
+                  "57ae0171245977343c27bfcf",
+                  "5d1b5e94d7ad1a2b865a96b0",
+                  "609bab8b455afd752b2e6138",
+                  "58d39d3d86f77445bb794ae7",
+                  "616554fe50224f204c1da2aa",
+                  "5c7d55f52e221644f31bff6a",
+                  "616584766ef05c2ce828ef57",
+                  "5b3b6dc75acfc47a8773fb1e",
+                  "615d8d878004cc50514c3233",
+                  "577d128124597739d65d0e56",
+                  "5c064c400db834001d23f468",
+                  "58d2664f86f7747fec5834f6",
+                  "5c1cdd302e221602b3137250",
+                  "61714b2467085e45ef140b2c",
+                  "5b31163c5acfc400153b71cb",
+                  "5a33b652c4a28232996e407c",
+                  "5a33b2c9c4a282000c5a9511",
+                  "59db7eed86f77461f8380365",
+                  "5a1ead28fcdbcb001912fa9f",
+                  "626bb8532c923541184624b4",
+                  "63fc449f5bd61c6cf3784a88",
+                  "6477772ea8a38bb2050ed4db",
+                  "6478641c19d732620e045e17",
+                  "64785e7c19d732620e045e15",
+                  "65392f611406374f82152ba5",
+                  "653931da5db71d30ab1d6296",
+                  "655f13e0a246670fb0373245",
+                  "62811f461d5df4475f46a332",
+                  "5b2389515acfc4771e1be0c0",
+                  "618b9643526131765025ab35",
+                  "618bab21526131765025ab3f",
+                  "5a37ca54c4a282000d72296a",
+                  "57c69dd424597774c03b7bbc",
+                  "5b3b99265acfc4704b4a1afb",
+                  "5aa66a9be5b5b0214e506e89",
+                  "5aa66c72e5b5b00016327c93",
+                  "6171407e50224f204c1da3c5",
+                  "61713cc4d8e3106d9806c109",
+                  "6567e751a715f85433025998",
+                  "5dff77c759400025ea5150cf",
+                  "5c86592b2e2216000e69e77c",
+                  "67641a851b2899700609901a",
+                  "68a5ab09c44fa287ba0a97b5"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        }
+      ],
+      "Chambers": [],
+      "Weight": 10.8,
+      "Width": 6,
+      "Height": 1,
+      "Ergonomics": 20,
+      "RecoilForceUp": 96,
+      "RecoilForceBack": 450,
+      "BaseMalfunctionChance": 0.21,
+      "CenterOfImpact": 0.032,
+      "Velocity": 3.5,
+      "HeatFactorGun": 0.85,
+      "CoolFactorGun": 2.96,
+      "ammoCaliber": "Caliber762x51",
+      "defAmmo": "58dd3ad986f77403051cba8f",
+      "defMagType": "eb6cf73da0c6e1cf4a5eed1d",
+      "bFirerate": 850,
+      "SingleFireRate": 450,
+      "weapFireType": [
+        "single",
+        "fullauto"
+      ]
+    },
+    "fleaPriceRoubles": 120000,
+    "handbookPriceRoubles": 120000,
+    "addtoTraders": false,
+    "addtoSecureFilters": false,
+    "locales": {
+      "en": {
+        "name": "MG 34 7.62x51 machine gun",
+        "shortName": "MG 34",
+        "description": "The Maschinengewehr 34, the German general-purpose machine gun designed by Heinrich Vollmer from the Rheinmetall MG 30 and adopted in 1934 (in service from 1936). Belt-fed from the left, with a two-part trigger (top for single shots, bottom for full auto), a quick-change barrel and a muzzle recoil booster that raises the rate of fire to 800-900 rounds per minute. Precisely machined and expensive (around 327 Reichsmark), it was known to be sensitive to dirt, sand and cold. This example has been re-chambered for 7.62x51 NATO."
+      },
+      "po": {
+        "name": "Metralhadora MG 34 7,62x51",
+        "shortName": "MG 34",
+        "description": "A Maschinengewehr 34, metralhadora de uso geral alemã projetada por Heinrich Vollmer a partir da MG 30 da Rheinmetall e adotada em 1934 (em serviço desde 1936). Alimentada por fita pela esquerda, tem gatilho de duas partes (em cima, tiro a tiro; embaixo, automático), cano de troca rápida e um reforçador de recuo na boca que eleva a cadência a 800-900 tiros por minuto. Usinada com precisão e cara (cerca de 327 Reichsmark), tinha fama de sensível a sujeira, areia e frio. Este exemplar foi recamarado para 7,62x51 NATO."
+      },
+      "ru": {
+        "name": "Пулемёт MG 34 7.62x51",
+        "shortName": "MG 34",
+        "description": "Maschinengewehr 34 — немецкий единый пулемёт, созданный Генрихом Фольмером на основе MG 30 фирмы Rheinmetall и принятый на вооружение в 1934 году (в войсках с 1936 года). Ленточное питание слева, двухсекционный спусковой крючок (верхняя часть — одиночный огонь, нижняя — автоматический), быстросменный ствол и дульный усилитель отдачи, поднимающий темп стрельбы до 800–900 выстрелов в минуту. Изготавливался с высокой точностью и стоил дорого (около 327 рейхсмарок), был чувствителен к грязи, песку и холоду. Этот экземпляр переделан под патрон 7.62x51 НАТО."
+      }
+    }
+  },
+  "eb6cf73da0c6e1cf4a5eed1d": {
+    "itemTplToClone": "660ea4453786cc0af808a1be",
+    "parentId": "5448bc234bdc2d3c308b4569",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "mag_mg34_drum_762x51_50.bundle",
+        "rcid": ""
+      },
+      "ExaminedByDefault": true,
+      "Cartridges": [
+        {
+          "_id": "08d01525960682c8fbd9eb99",
+          "_max_count": 50,
+          "_name": "cartridges",
+          "_parent": "eb6cf73da0c6e1cf4a5eed1d",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5a6086ea4f39f99cd479502f",
+                  "5a608bf24f39f98ffc77720e",
+                  "58dd3ad986f77403051cba8f",
+                  "5e023e53d4353e3302577c4c",
+                  "5efb0c1bd79ff02a1f5e68d9",
+                  "5e023e6e34d52a55c3304f71",
+                  "5e023e88277cce2b522ff2b1",
+                  "6768c25aa7b238f14a08d3f6"
+                ]
+              }
+            ]
+          },
+          "_proto": "5748538b2459770af276a261"
+        }
+      ],
+      "Weight": 0.85,
+      "Width": 2,
+      "Height": 2,
+      "ExtraSizeDown": 1,
+      "Ergonomics": -8,
+      "MalfunctionChance": 0.01
+    },
+    "fleaPriceRoubles": 12000,
+    "handbookPriceRoubles": 12000,
+    "addtoTraders": false,
+    "addtoSecureFilters": false,
+    "locales": {
+      "en": {
+        "name": "MG 34 Gurttrommel 50-round belt drum",
+        "shortName": "Gurttrommel",
+        "description": "A Gurttrommel 34 belt drum holding a 50-round belt for the MG 34, hooked on the left side of the receiver. Used for assault fire, when the gunner had to move with the gun."
+      },
+      "po": {
+        "name": "Tambor de fita Gurttrommel de 50 cartuchos para MG 34",
+        "shortName": "Gurttrommel",
+        "description": "Tambor Gurttrommel 34 com uma fita de 50 cartuchos para a MG 34, preso do lado esquerdo do receptor. Usado no tiro de assalto, quando o atirador precisava se deslocar com a arma."
+      },
+      "ru": {
+        "name": "Патронная коробка Gurttrommel на 50 патронов для MG 34",
+        "shortName": "Gurttrommel",
+        "description": "Барабанная коробка Gurttrommel 34 с лентой на 50 патронов для MG 34, крепится слева к ствольной коробке. Применялась при стрельбе на ходу, когда пулемётчику нужно было перемещаться с оружием."
+      }
+    }
+  },
+  "8f5f172410f7a7c74e08ca0e": {
+    "itemTplToClone": "6601281fc752a02bbe05e696",
+    "parentId": "550aa4bf4bdc2dd6348b456b",
+    "handbookParentId": "5b5f724c86f774093f2ecf15",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "muzzle_mg34_cone_762x51.bundle",
+        "rcid": ""
+      },
+      "ExaminedByDefault": true,
+      "Slots": [],
+      "Weight": 0.2,
+      "Width": 1,
+      "Height": 1,
+      "Ergonomics": -1,
+      "Recoil": -2,
+      "Velocity": 0
+    },
+    "fleaPriceRoubles": 4500,
+    "handbookPriceRoubles": 4500,
+    "addtoTraders": false,
+    "addtoSecureFilters": false,
+    "locales": {
+      "en": {
+        "name": "MG 34 muzzle recoil booster",
+        "shortName": "MG 34 RV",
+        "description": "The cone-shaped Rückstoßverstärker of the MG 34: it traps muzzle gases to push the barrel and bolt back harder, raising the rate of fire, and doubles as a flash hider. It does little to tame recoil."
+      },
+      "po": {
+        "name": "Reforçador de recuo de boca da MG 34",
+        "shortName": "MG 34 RV",
+        "description": "O Rückstoßverstärker cônico da MG 34: prende os gases da boca para empurrar o cano e o ferrolho para trás com mais força, aumentando a cadência, e serve também de quebra-chamas. Quase não reduz o recuo."
+      },
+      "ru": {
+        "name": "Дульный усилитель отдачи MG 34",
+        "shortName": "MG 34 RV",
+        "description": "Конический Rückstoßverstärker пулемёта MG 34: задерживает пороховые газы, сильнее отбрасывая ствол и затвор назад и повышая темп стрельбы, а также служит пламегасителем. Отдачу почти не снижает."
+      }
+    }
+  }
+}

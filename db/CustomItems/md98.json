@@ -1,0 +1,228 @@
+{
+  "475d31e4cee9c98fa6bd5221": {
+    "itemTplToClone": "5a17f98cfcdbcb0980087290",
+    "parentId": "5447b5cf4bdc2d65278b4567",
+    "handbookParentId": "5b5f792486f77447ed5636b3",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Slots": [
+        {
+          "_id": "3275b2fc57465eb50d6dcdbd",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_magazine",
+          "_parent": "475d31e4cee9c98fa6bd5221",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "50fd08faa838eda3c9b60434"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c394bdc2dae468b4577",
+          "_required": false
+        },
+        {
+          "_id": "1e2258379eb16ae660e62eec",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_stock",
+          "_parent": "475d31e4cee9c98fa6bd5221",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5a17fb9dfcdbcbcae6687291"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "7cf815664484cf493c39b103",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_pistol_grip",
+          "_parent": "475d31e4cee9c98fa6bd5221",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5a17fc70fcdbcb0176308b3d"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": true
+        },
+        {
+          "_id": "0b9f25ac3d297e414464795e",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_sight_front",
+          "_parent": "475d31e4cee9c98fa6bd5221",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5aba62f8d8ce87001943946b"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        },
+        {
+          "_id": "3153b1677a497018dbff3356",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_sight_rear",
+          "_parent": "475d31e4cee9c98fa6bd5221",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5aba639ed8ce8700182ece67",
+                  "5aba637ad8ce87001773e17f"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        }
+      ],
+      "Chambers": [
+        {
+          "_id": "ea209501746777519e8ccd0c",
+          "_mergeSlotWithChildren": false,
+          "_name": "patron_in_weapon",
+          "_parent": "475d31e4cee9c98fa6bd5221",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5efb0da7a29a85116f6ea05f",
+                  "5c3df7d588a4501f290594e5",
+                  "58864a4f2459770fcc257101",
+                  "56d59d3ad2720bdb418b4577",
+                  "5c925fa22e221601da359b7b",
+                  "5a3c16fe86f77452b62de32a",
+                  "5efb0e16aeb21837e749c7ff",
+                  "5c0d56a986f774449d5de529",
+                  "64b7bbb74b75259c590fa897"
+                ]
+              }
+            ]
+          },
+          "_proto": "55d4af244bdc2d962f8b4571",
+          "_required": false
+        }
+      ],
+      "Weight": 1.037,
+      "Ergonomics": 66,
+      "RecoilForceUp": 362,
+      "RecoilForceBack": 286,
+      "CenterOfImpact": 0.28,
+      "Velocity": 0,
+      "bFirerate": 650,
+      "HeatFactorByShot": 4.1,
+      "BaseMalfunctionChance": 0.19,
+      "DurabilityBurnRatio": 1.2,
+      "OperatingResource": 3800,
+      "RepairCost": 64,
+      "ammoCaliber": "Caliber9x19PARA",
+      "defAmmo": "64b7bbb74b75259c590fa897",
+      "defMagType": "50fd08faa838eda3c9b60434",
+      "RarityPvE": "Rare"
+    },
+    "fleaPriceRoubles": 21000,
+    "handbookPriceRoubles": 14000,
+    "addtoTraders": false,
+    "addtoSecureFilters": false,
+    "locales": {
+      "en": {
+        "name": "Md. 98 \"Dracula\" 9x19 machine pistol",
+        "shortName": "Md. 98",
+        "description": "The Pistol Md. 1998, also known as \"Dracula\", is a Romanian machine pistol chambered in 9x19 Parabellum, designed in 1998 and manufactured by Uzina Mecanică Sadu. Its design and operation are based on the Soviet Stechkin APS automatic pistol. Since 2003 it has been in service with the anti-terrorist brigade of the Romanian Intelligence Service."
+      },
+      "po": {
+        "name": "Pistola-metralhadora Md. 98 \"Dracula\" 9x19",
+        "shortName": "Md. 98",
+        "description": "A Pistola Md. 1998, também conhecida como \"Dracula\", é uma pistola-metralhadora romena em 9x19 Parabellum, projetada em 1998 e fabricada pela Uzina Mecanică Sadu. Seu projeto e funcionamento são baseados na pistola automática soviética Stechkin APS. Desde 2003 está em serviço na brigada antiterrorismo do Serviço Romeno de Informações."
+      },
+      "ru": {
+        "name": "Автоматический пистолет Md. 98 «Dracula» 9x19",
+        "shortName": "Md. 98",
+        "description": "Пистолет Md. 1998, также известный как «Dracula», — румынский автоматический пистолет под патрон 9x19 Parabellum, разработанный в 1998 году и выпускаемый заводом Uzina Mecanică Sadu. Его устройство и принцип работы основаны на советском автоматическом пистолете Стечкина (АПС). С 2003 года состоит на вооружении антитеррористической бригады Румынской службы информации."
+      }
+    }
+  },
+  "50fd08faa838eda3c9b60434": {
+    "itemTplToClone": "5a17fb03fcdbcbcae668728f",
+    "parentId": "5448bc234bdc2d3c308b4569",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "mag_md98_9x19_20.bundle",
+        "rcid": ""
+      },
+      "Cartridges": [
+        {
+          "_id": "4657d403b3a179eca1a722f3",
+          "_max_count": 20,
+          "_name": "cartridges",
+          "_parent": "50fd08faa838eda3c9b60434",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5efb0da7a29a85116f6ea05f",
+                  "5c3df7d588a4501f290594e5",
+                  "58864a4f2459770fcc257101",
+                  "56d59d3ad2720bdb418b4577",
+                  "5c925fa22e221601da359b7b",
+                  "5a3c16fe86f77452b62de32a",
+                  "5efb0e16aeb21837e749c7ff",
+                  "5c0d56a986f774449d5de529",
+                  "64b7bbb74b75259c590fa897"
+                ]
+              }
+            ]
+          },
+          "_proto": "5748538b2459770af276a261"
+        }
+      ],
+      "Weight": 0.046,
+      "RarityPvE": "Rare"
+    },
+    "fleaPriceRoubles": 1200,
+    "handbookPriceRoubles": 1000,
+    "addtoTraders": false,
+    "addtoSecureFilters": false,
+    "locales": {
+      "en": {
+        "name": "Md. 98 9x19 20-round magazine",
+        "shortName": "Md. 98",
+        "description": "A standard 20-round 9x19 magazine for the Md. 98 \"Dracula\" machine pistol."
+      },
+      "po": {
+        "name": "Carregador de 20 cartuchos 9x19 para Md. 98",
+        "shortName": "Md. 98",
+        "description": "Carregador padrão de 20 cartuchos 9x19 para a pistola-metralhadora Md. 98 \"Dracula\"."
+      },
+      "ru": {
+        "name": "Магазин на 20 патронов 9x19 для Md. 98",
+        "shortName": "Md. 98",
+        "description": "Стандартный магазин на 20 патронов 9x19 для автоматического пистолета Md. 98 «Dracula»."
+      }
+    }
+  }
+}

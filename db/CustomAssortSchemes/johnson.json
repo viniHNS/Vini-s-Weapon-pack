@@ -1,0 +1,42 @@
+{
+  "5935c25fb3acc3127c3d8cd9": {
+    "items": [
+      {
+        "_id": "f90ade005b6f330c020870d3",
+        "_tpl": "ebb8c8db25b953b7f2ad6c0d",
+        "parentId": "hideout",
+        "slotId": "hideout",
+        "upd": {
+          "UnlimitedCount": true,
+          "StackObjectsCount": 999999,
+          "Repairable": {
+            "Durability": 100,
+            "MaxDurability": 100
+          },
+          "FireMode": {
+            "FireMode": "single"
+          }
+        }
+      },
+      {
+        "_id": "a367cd119b30c950985421ba",
+        "_tpl": "fee2a86a641ddbed4fccbf5f",
+        "parentId": "f90ade005b6f330c020870d3",
+        "slotId": "mod_magazine"
+      }
+    ],
+    "barter_scheme": {
+      "f90ade005b6f330c020870d3": [
+        [
+          {
+            "count": 480,
+            "_tpl": "5696686a4bdc2da3298b456a"
+          }
+        ]
+      ]
+    },
+    "loyal_level_items": {
+      "f90ade005b6f330c020870d3": 2
+    }
+  }
+}

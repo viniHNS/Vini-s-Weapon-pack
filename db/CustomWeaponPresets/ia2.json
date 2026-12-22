@@ -1,0 +1,58 @@
+{
+  "c243772b46b247e835ff402a": {
+    "_id": "c243772b46b247e835ff402a",
+    "_type": "Preset",
+    "_changeWeaponName": false,
+    "_name": "IMBEL IA2 Default",
+    "_parent": "74bc22e6347782e3e7dcd341",
+    "_items": [
+      {
+        "_id": "74bc22e6347782e3e7dcd341",
+        "_tpl": "e62efe0c53eefa1c49e0e766",
+        "upd": {
+          "Repairable": {
+            "Durability": 100,
+            "MaxDurability": 100
+          },
+          "FireMode": {
+            "FireMode": "single"
+          },
+          "Foldable": {
+            "Folded": false
+          }
+        }
+      },
+      {
+        "_id": "292eb433c0401cc9d882583d",
+        "_tpl": "c4c172ba8cc9b9b69e7fd807",
+        "parentId": "74bc22e6347782e3e7dcd341",
+        "slotId": "mod_pistol_grip"
+      },
+      {
+        "_id": "677240e8731692898c1f8e80",
+        "_tpl": "61840bedd92c473c77021635",
+        "parentId": "74bc22e6347782e3e7dcd341",
+        "slotId": "mod_magazine"
+      },
+      {
+        "_id": "9a2cca163148e28ef4b19d04",
+        "_tpl": "47453e81111ba551208a8e30",
+        "parentId": "74bc22e6347782e3e7dcd341",
+        "slotId": "mod_stock"
+      },
+      {
+        "_id": "72d15b5dc5c9dc64a2866e56",
+        "_tpl": "c9f2792d07a21e03266f9371",
+        "parentId": "74bc22e6347782e3e7dcd341",
+        "slotId": "mod_barrel"
+      },
+      {
+        "_id": "fc90b06f70fe3c698d04e109",
+        "_tpl": "0f93e911cb7aef61dcceebaf",
+        "parentId": "72d15b5dc5c9dc64a2866e56",
+        "slotId": "mod_muzzle"
+      }
+    ],
+    "_encyclopedia": "e62efe0c53eefa1c49e0e766"
+  }
+}

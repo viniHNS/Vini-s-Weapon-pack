@@ -1,0 +1,37 @@
+{
+  "daf8589248748e218a52e8b3": {
+    "_id": "daf8589248748e218a52e8b3",
+    "_type": "Preset",
+    "_changeWeaponName": false,
+    "_name": "Luger P08",
+    "_encyclopedia": "f675dd839b3db213cdb41796",
+    "_parent": "b2c7f905f0834dc31558a953",
+    "_items": [
+      {
+        "_id": "b2c7f905f0834dc31558a953",
+        "_tpl": "f675dd839b3db213cdb41796",
+        "upd": {
+          "Repairable": {
+            "Durability": 100,
+            "MaxDurability": 100
+          },
+          "FireMode": {
+            "FireMode": "single"
+          }
+        }
+      },
+      {
+        "_id": "1aeda04447a8de1c4ce3689d",
+        "_tpl": "92a2fa1eacf914cb7d40fea5",
+        "parentId": "b2c7f905f0834dc31558a953",
+        "slotId": "mod_barrel"
+      },
+      {
+        "_id": "68e6e216a525725a7d4af111",
+        "_tpl": "2de136b8b0c61bfa73ac765b",
+        "parentId": "b2c7f905f0834dc31558a953",
+        "slotId": "mod_magazine"
+      }
+    ]
+  }
+}

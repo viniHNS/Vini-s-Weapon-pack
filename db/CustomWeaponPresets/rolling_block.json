@@ -1,0 +1,25 @@
+{
+  "a89c0bed8d465fb0302346fd": {
+    "_id": "a89c0bed8d465fb0302346fd",
+    "_type": "Preset",
+    "_changeWeaponName": false,
+    "_name": "Remington Rolling Block",
+    "_encyclopedia": "cb6e944c102c936e3a50e77b",
+    "_parent": "56e8c14568fdebe7bb2198f9",
+    "_items": [
+      {
+        "_id": "56e8c14568fdebe7bb2198f9",
+        "_tpl": "cb6e944c102c936e3a50e77b",
+        "upd": {
+          "Repairable": {
+            "Durability": 100,
+            "MaxDurability": 100
+          },
+          "FireMode": {
+            "FireMode": "single"
+          }
+        }
+      }
+    ]
+  }
+}

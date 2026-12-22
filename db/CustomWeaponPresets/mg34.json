@@ -1,0 +1,37 @@
+{
+  "9b37c1580a438d4fbdb8c0fb": {
+    "_id": "9b37c1580a438d4fbdb8c0fb",
+    "_type": "Preset",
+    "_changeWeaponName": false,
+    "_name": "MG 34",
+    "_encyclopedia": "d23eef7baf4f6b19cb59e117",
+    "_parent": "0b1d31d8dcccbe11cdaeef06",
+    "_items": [
+      {
+        "_id": "0b1d31d8dcccbe11cdaeef06",
+        "_tpl": "d23eef7baf4f6b19cb59e117",
+        "upd": {
+          "Repairable": {
+            "Durability": 100,
+            "MaxDurability": 100
+          },
+          "FireMode": {
+            "FireMode": "fullauto"
+          }
+        }
+      },
+      {
+        "_id": "8e49b394dcfc054eb9cd0c1b",
+        "_tpl": "eb6cf73da0c6e1cf4a5eed1d",
+        "parentId": "0b1d31d8dcccbe11cdaeef06",
+        "slotId": "mod_magazine"
+      },
+      {
+        "_id": "25a40660bb1fbd7d6c2b5f5a",
+        "_tpl": "8f5f172410f7a7c74e08ca0e",
+        "parentId": "0b1d31d8dcccbe11cdaeef06",
+        "slotId": "mod_muzzle"
+      }
+    ]
+  }
+}

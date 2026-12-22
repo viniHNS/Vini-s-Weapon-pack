@@ -1,0 +1,31 @@
+{
+  "013fc8bc45b9cd1cf25f950d": {
+    "_id": "013fc8bc45b9cd1cf25f950d",
+    "_type": "Preset",
+    "_changeWeaponName": false,
+    "_name": "Kolibri Default",
+    "_encyclopedia": "d0a27809ae994a98f572c76f",
+    "_parent": "ec3d110f5b4c15be681e2e68",
+    "_items": [
+      {
+        "_id": "ec3d110f5b4c15be681e2e68",
+        "_tpl": "d0a27809ae994a98f572c76f",
+        "upd": {
+          "Repairable": {
+            "Durability": 100,
+            "MaxDurability": 100
+          },
+          "FireMode": {
+            "FireMode": "single"
+          }
+        }
+      },
+      {
+        "_id": "66aa5b587514ff10a67f9139",
+        "_tpl": "698d3b4e2173abedacfb506f",
+        "parentId": "ec3d110f5b4c15be681e2e68",
+        "slotId": "mod_magazine"
+      }
+    ]
+  }
+}

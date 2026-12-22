@@ -1,0 +1,808 @@
+{
+  "manifest": [
+    {
+      "key": "weapon_luger_p08_9x19_container.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "assets/content/audio/banks/glock17.bundle",
+        "assets/content/audio/blendoptions/assets.bundle",
+        "assets/content/audio/weapons/ak74.bundle",
+        "assets/content/audio/weapons/generic",
+        "assets/content/audio/weapons/glock17.bundle",
+        "assets/content/audio/weapons/grach.bundle",
+        "assets/content/audio/weapons/kedr.bundle",
+        "assets/content/audio/weapons/mpx.bundle",
+        "assets/content/audio/weapons/pm.bundle",
+        "assets/content/weapons/additional_hands/client_assets.bundle",
+        "assets/content/weapons/animations/simple_animations.bundle",
+        "assets/content/weapons/animations/spirit_animations.bundle",
+        "luger_assets.bundle",
+        "luger_textures.bundle",
+        "assets/content/weapons/glock18c/client_assets.bundle",
+        "assets/content/weapons/weapon_root_anim_fix.bundle",
+        "assets/content/weapons/wip/kibas tuning prefabs/muzzlejets_templates/default_assets.bundle",
+        "assets/systems/effects/heathaze/defaultheathaze.bundle",
+        "assets/systems/effects/muzzleflash/muzzleflash.bundle",
+        "assets/systems/effects/smoke.bundle",
+        "cubemaps",
+        "shaders",
+        "luger_sounds.bundle"
+      ]
+    },
+    {
+      "key": "luger_sounds.bundle",
+      "dependencyKeys": [
+        "assets/content/audio/blendoptions/assets.bundle"
+      ]
+    },
+    {
+      "key": "luger_assets.bundle",
+      "dependencyKeys": [
+        "luger_textures.bundle",
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "luger_textures.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "barrel_luger_p08_100mm_9x19.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "assets/systems/effects/smoke.bundle",
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "mag_luger_p08_9x19_8.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "cubemaps",
+        "shaders",
+        "luger_textures.bundle"
+      ]
+    },
+    {
+      "key": "assets/content/weapons/m1garand/weapon_springfield_m1_garand_container.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "assets/content/audio/banks/m1a.bundle",
+        "assets/content/audio/blendoptions/assets.bundle",
+        "assets/content/audio/weapons/ak74.bundle",
+        "assets/content/audio/weapons/generic",
+        "assets/content/weapons/additional_hands/client_assets.bundle",
+        "assets/content/weapons/animations/simple_animations.bundle",
+        "assets/content/weapons/animations/spirit_animations.bundle",
+        "assets/content/weapons/m1a/client_assets.bundle",
+        "assets/content/weapons/weapon_root_anim_fix.bundle",
+        "assets/content/weapons/wip/kibas tuning prefabs/muzzlejets_templates/default_assets.bundle",
+        "assets/systems/effects/heathaze/defaultheathaze.bundle",
+        "assets/systems/effects/muzzleflash/muzzleflash.bundle",
+        "assets/systems/effects/smoke.bundle",
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "assets/content/items/mods/magazines/mag_m1_garand_8rd.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "weapon_mp40_9x19_container.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "mp40_sounds.bundle",
+        "assets/content/audio/blendoptions/assets.bundle",
+        "assets/content/audio/weapons/ak74.bundle",
+        "assets/content/audio/weapons/generic",
+        "assets/content/audio/weapons/kedr.bundle",
+        "assets/content/audio/weapons/sks.bundle",
+        "assets/content/weapons/additional_hands/client_assets.bundle",
+        "assets/content/weapons/animations/simple_animations.bundle",
+        "assets/content/weapons/animations/spirit_animations.bundle",
+        "mp40_assets.bundle",
+        "mp40_textures.bundle",
+        "assets/content/weapons/weapon_root_anim_fix.bundle",
+        "assets/content/weapons/wip/kibas tuning prefabs/muzzlejets_templates/default_assets.bundle",
+        "assets/systems/effects/heathaze/defaultheathaze.bundle",
+        "assets/systems/effects/muzzleflash/muzzleflash.bundle",
+        "assets/systems/effects/smoke.bundle",
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "mp40_sounds.bundle",
+      "dependencyKeys": [
+        "assets/content/audio/blendoptions/assets.bundle"
+      ]
+    },
+    {
+      "key": "mp40_assets.bundle",
+      "dependencyKeys": [
+        "mp40_textures.bundle",
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "mp40_textures.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "mag_mp40_9x19_32.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "weapon_mg34_762x51_container.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "assets/content/audio/banks/mp5.bundle",
+        "assets/content/audio/blendoptions/assets.bundle",
+        "assets/content/audio/weapons/generic",
+        "assets/content/audio/weapons/kedr.bundle",
+        "assets/content/audio/weapons/mp5.bundle",
+        "assets/content/weapons/additional_hands/client_assets.bundle",
+        "assets/content/weapons/animations/simple_animations.bundle",
+        "assets/content/weapons/animations/spirit_animations.bundle",
+        "mg34_textures.bundle",
+        "mg34_assets.bundle",
+        "mg34_controller.bundle",
+        "assets/content/weapons/pkm/client_assets.bundle",
+        "assets/content/weapons/pkm/textures/client_assets.bundle",
+        "assets/content/weapons/rpd/client_assets.bundle",
+        "assets/content/weapons/rpd/textures/client_assets.bundle",
+        "assets/content/weapons/rpd/weapon_zid_rpd_762x39_container.bundle",
+        "assets/content/weapons/rpk16/client_assets.bundle",
+        "assets/content/weapons/rpk16/textures/client_assets.bundle",
+        "assets/content/weapons/weapon_root_anim_fix.bundle",
+        "assets/content/weapons/wip/kibas tuning prefabs/muzzlejets_templates/default_assets.bundle",
+        "assets/systems/effects/heathaze/defaultheathaze.bundle",
+        "assets/systems/effects/muzzleflash/muzzleflash.bundle",
+        "assets/systems/effects/smoke.bundle",
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "mg34_assets.bundle",
+      "dependencyKeys": [
+        "mg34_textures.bundle",
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "mg34_textures.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "mg34_controller.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "assets/content/audio/banks/mp5.bundle",
+        "assets/content/audio/blendoptions/assets.bundle",
+        "assets/content/audio/weapons/generic",
+        "assets/content/audio/weapons/kedr.bundle",
+        "assets/content/audio/weapons/mp5.bundle",
+        "assets/content/weapons/additional_hands/client_assets.bundle",
+        "assets/content/weapons/animations/simple_animations.bundle",
+        "assets/content/weapons/animations/spirit_animations.bundle",
+        "mg34_assets.bundle",
+        "assets/content/weapons/pkm/client_assets.bundle",
+        "assets/content/weapons/pkm/textures/client_assets.bundle",
+        "assets/content/weapons/rpd/client_assets.bundle",
+        "assets/content/weapons/rpd/textures/client_assets.bundle",
+        "assets/content/weapons/rpd/weapon_zid_rpd_762x39_container.bundle",
+        "assets/content/weapons/rpk16/client_assets.bundle",
+        "assets/content/weapons/rpk16/textures/client_assets.bundle",
+        "assets/content/weapons/weapon_root_anim_fix.bundle",
+        "assets/content/weapons/wip/kibas tuning prefabs/muzzlejets_templates/default_assets.bundle",
+        "assets/systems/effects/heathaze/defaultheathaze.bundle",
+        "assets/systems/effects/muzzleflash/muzzleflash.bundle",
+        "assets/systems/effects/smoke.bundle",
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "mag_mg34_drum_762x51_50.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "muzzle_mg34_cone_762x51.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "assets/systems/effects/smoke.bundle",
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "remington_rolling_block_textures.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "remington_rolling_block_assets.bundle",
+      "dependencyKeys": [
+        "cubemaps",
+        "shaders",
+        "remington_rolling_block_textures.bundle"
+      ]
+    },
+    {
+      "key": "weapon_remington_rolling_block_1163x53r_container.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "assets/content/audio/banks/m1a.bundle",
+        "assets/content/audio/banks/mr133.bundle",
+        "assets/content/audio/blendoptions/assets.bundle",
+        "assets/content/audio/weapons/generic",
+        "assets/content/audio/weapons/kedr.bundle",
+        "assets/content/audio/weapons/mr133.bundle",
+        "assets/content/audio/weapons/pm.bundle",
+        "assets/content/audio/weapons/saiga12.bundle",
+        "assets/content/audio/weapons/sv98.bundle",
+        "assets/content/items/mods/magazines/mag_mr133_izhmeh_12g_6_.textures.bundle",
+        "assets/content/weapons/additional_hands/client_assets.bundle",
+        "assets/content/weapons/animations/spirit_animations.bundle",
+        "remington_rolling_block_assets.bundle",
+        "remington_rolling_block_textures.bundle",
+        "assets/content/weapons/mr133/client_assets.bundle",
+        "assets/content/weapons/mr133/textures/client_assets.bundle",
+        "assets/content/weapons/mr133/weapon_izhmeh_mr133_12g_container.bundle",
+        "assets/content/weapons/weapon_root_anim_fix.bundle",
+        "assets/content/weapons/wip/kibas tuning prefabs/muzzlejets_templates/default_assets.bundle",
+        "assets/systems/effects/heathaze/defaultheathaze.bundle",
+        "assets/systems/effects/muzzleflash/muzzleflash.bundle",
+        "assets/systems/effects/smoke.bundle",
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "assets/content/weapons/panzerfaust60/weapon_hasag_panzerfaust_60_container.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "assets/content/audio/blendoptions/assets.bundle",
+        "assets/content/audio/weapons/generic",
+        "assets/content/audio/weapons/pm.bundle",
+        "assets/content/weapons/additional_hands/client_assets.bundle",
+        "assets/content/weapons/animations/simple_animations.bundle",
+        "assets/content/weapons/animations/spirit_animations.bundle",
+        "assets/content/weapons/panzerfaust60/panzerfaust60_assets.bundle",
+        "assets/content/weapons/panzerfaust60/panzerfaust60_textures.bundle",
+        "assets/content/weapons/weapon_root_anim_fix.bundle",
+        "assets/systems/effects/muzzleflash/muzzleflash.bundle",
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "assets/content/weapons/panzerfaust60/panzerfaust60_assets.bundle",
+      "dependencyKeys": [
+        "assets/content/weapons/panzerfaust60/panzerfaust60_textures.bundle",
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "assets/content/weapons/panzerfaust60/panzerfaust60_textures.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "assets/content/weapons/panzerfaust60/patron_panzerfaust_60.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "assets/content/audio/banks/grenade.bundle",
+        "assets/content/audio/weapons/rgd.bundle",
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "assets/content/weapons/c96/weapon_mauser_c96_9x19_container.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "assets/content/audio/banks/tt.bundle",
+        "assets/content/audio/blendoptions/assets.bundle",
+        "assets/content/audio/weapons/generic",
+        "assets/content/audio/weapons/kedr.bundle",
+        "assets/content/audio/weapons/pb.bundle",
+        "assets/content/audio/weapons/pm.bundle",
+        "assets/content/audio/weapons/tt.bundle",
+        "assets/content/weapons/additional_hands/client_assets.bundle",
+        "assets/content/weapons/animations/simple_animations.bundle",
+        "assets/content/weapons/animations/spirit_animations.bundle",
+        "assets/content/weapons/c96/c96_assets.bundle",
+        "assets/content/weapons/c96/c96_textures.bundle",
+        "assets/content/weapons/weapon_root_anim_fix.bundle",
+        "assets/content/weapons/wip/kibas tuning prefabs/muzzlejets_templates/default_assets.bundle",
+        "assets/systems/effects/heathaze/defaultheathaze.bundle",
+        "assets/systems/effects/muzzleflash/muzzleflash.bundle",
+        "assets/systems/effects/smoke.bundle",
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "assets/content/weapons/c96/c96_assets.bundle",
+      "dependencyKeys": [
+        "assets/content/weapons/c96/c96_textures.bundle",
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "assets/content/weapons/c96/c96_textures.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "assets/content/items/mods/magazines/mag_mauser_c96_9x19_10.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "assets/content/items/mods/stocks/stock_mauser_c96_holster.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "assets/content/weapons/m1897/m1897_textures.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "assets/content/weapons/m1897/m1897_assets.bundle",
+      "dependencyKeys": [
+        "assets/content/weapons/m1897/m1897_textures.bundle",
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "assets/content/weapons/m1897/weapon_winchester_m1897_12g_container.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "assets/content/audio/banks/m870.bundle",
+        "assets/content/audio/banks/mr133.bundle",
+        "assets/content/audio/blendoptions/assets.bundle",
+        "assets/content/audio/weapons/generic",
+        "assets/content/audio/weapons/mr133.bundle",
+        "assets/content/weapons/additional_hands/client_assets.bundle",
+        "assets/content/weapons/animations/simple_animations.bundle",
+        "assets/content/weapons/animations/spirit_animations.bundle",
+        "assets/content/weapons/m1897/m1897_assets.bundle",
+        "assets/content/weapons/m1897/m1897_textures.bundle",
+        "assets/content/weapons/weapon_root_anim_fix.bundle",
+        "assets/content/weapons/wip/kibas tuning prefabs/muzzlejets_templates/default_assets.bundle",
+        "assets/systems/effects/heathaze/defaultheathaze.bundle",
+        "assets/systems/effects/muzzleflash/muzzleflash.bundle",
+        "assets/systems/effects/smoke.bundle",
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "assets/content/items/mods/handguards/handguard_m1897_wood.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "assets/content/weapons/m1897/m1897_assets.bundle",
+        "assets/content/weapons/m1897/m1897_textures.bundle",
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "assets/content/items/mods/barrels/barrel_m1897_20in.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "assets/content/weapons/m1897/m1897_assets.bundle",
+        "assets/content/weapons/m1897/m1897_textures.bundle",
+        "assets/content/weapons/wip/kibas tuning prefabs/muzzlejets_templates/default_assets.bundle",
+        "assets/systems/effects/heathaze/defaultheathaze.bundle",
+        "assets/systems/effects/muzzleflash/muzzleflash.bundle",
+        "assets/systems/effects/smoke.bundle",
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "assets/content/items/mods/magazines/mag_m1897_12g_5.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "assets/content/weapons/m1897/m1897_assets.bundle",
+        "assets/content/weapons/m1897/m1897_textures.bundle",
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "assets/content/weapons/liberator/weapon_guide_lamp_fp45_liberator_1143x23_container.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "assets/content/audio/banks/glock17.bundle",
+        "assets/content/audio/blendoptions/assets.bundle",
+        "assets/content/audio/weapons/ak74.bundle",
+        "assets/content/audio/weapons/generic",
+        "assets/content/audio/weapons/glock17.bundle",
+        "assets/content/audio/weapons/grach.bundle",
+        "assets/content/audio/weapons/kedr.bundle",
+        "assets/content/audio/weapons/mpx.bundle",
+        "assets/content/audio/weapons/pm.bundle",
+        "assets/content/weapons/additional_hands/client_assets.bundle",
+        "assets/content/weapons/animations/spirit_animations.bundle",
+        "assets/content/weapons/liberator/liberator_assets.bundle",
+        "assets/content/weapons/liberator/liberator_textures.bundle",
+        "assets/content/weapons/weapon_root_anim_fix.bundle",
+        "assets/content/weapons/wip/kibas tuning prefabs/muzzlejets_templates/default_assets.bundle",
+        "assets/systems/effects/heathaze/defaultheathaze.bundle",
+        "assets/systems/effects/muzzleflash/muzzleflash.bundle",
+        "assets/systems/effects/smoke.bundle",
+        "cubemaps",
+        "shaders",
+        "assets/content/weapons/liberator/liberator_sounds.bundle"
+      ]
+    },
+    {
+      "key": "assets/content/weapons/liberator/liberator_assets.bundle",
+      "dependencyKeys": [
+        "assets/content/weapons/liberator/liberator_textures.bundle",
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "assets/content/weapons/liberator/liberator_textures.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "assets/content/weapons/liberator/liberator_sounds.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "assets/content/weapons/johnson/weapon_johnson_m1941_762x63_container.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "assets/content/weapons/johnson/johnson_sounds.bundle",
+        "assets/content/audio/blendoptions/assets.bundle",
+        "assets/content/audio/weapons/ak74.bundle",
+        "assets/content/audio/weapons/dvl.bundle",
+        "assets/content/audio/weapons/generic",
+        "assets/content/audio/weapons/mosin/instr/mosin_round_load_snd",
+        "assets/content/audio/weapons/sks.bundle",
+        "assets/content/prefabs/muzzleflash_base.bundle",
+        "assets/content/weapons/additional_hands/client_assets.bundle",
+        "assets/content/weapons/animations/spirit_animations.bundle",
+        "assets/content/weapons/johnson/johnson_assets.bundle",
+        "assets/content/weapons/johnson/johnson_textures.bundle",
+        "assets/content/weapons/weapon_root_anim_fix.bundle",
+        "assets/systems/effects/heathaze/defaultheathaze.bundle",
+        "assets/systems/effects/muzzleflash/muzzleflash.bundle",
+        "assets/systems/effects/smoke.bundle",
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "assets/content/weapons/johnson/johnson_assets.bundle",
+      "dependencyKeys": [
+        "assets/content/weapons/johnson/johnson_textures.bundle",
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "assets/content/weapons/johnson/johnson_textures.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "assets/content/items/mods/magazines/mag_johnson_m1941_762x63_10.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "assets/content/weapons/johnson/johnson_sounds.bundle",
+      "dependencyKeys": [
+        "assets/content/audio/blendoptions/assets.bundle"
+      ]
+    },
+    {
+      "key": "assets/content/weapons/svu/weapon_tskib_svu_a_762x54_container.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "assets/content/audio/banks/ash12.bundle",
+        "assets/content/audio/blendoptions/assets.bundle",
+        "assets/content/audio/weapons/ak74.bundle",
+        "assets/content/audio/weapons/generic",
+        "assets/content/weapons/additional_hands/client_assets.bundle",
+        "assets/content/weapons/ak74/client_assets.bundle",
+        "assets/content/weapons/ak74/textures/client_assets.bundle",
+        "assets/content/weapons/ak74m/textures/client_assets.bundle",
+        "assets/content/weapons/animations/simple_animations.bundle",
+        "assets/content/weapons/animations/spirit_animations.bundle",
+        "assets/content/weapons/ash12/client_assets.bundle",
+        "assets/content/weapons/ash12/textures/client_assets.bundle",
+        "assets/content/weapons/weapon_root_anim_fix.bundle",
+        "assets/content/weapons/wip/kibas tuning prefabs/muzzlejets_templates/default_assets.bundle",
+        "assets/systems/effects/heathaze/defaultheathaze.bundle",
+        "assets/systems/effects/muzzleflash/muzzleflash.bundle",
+        "assets/systems/effects/smoke.bundle",
+        "cubemaps",
+        "shaders",
+        "assets/content/weapons/svu/svu_assets.bundle",
+        "assets/content/weapons/svd/client_assets.bundle",
+        "assets/content/weapons/svd/textures/client_assets.bundle",
+        "assets/content/weapons/svu/svu_sounds.bundle",
+        "assets/content/weapons/svu/svu_animations.bundle"
+      ]
+    },
+    {
+      "key": "assets/content/weapons/svu/svu_assets.bundle",
+      "dependencyKeys": [
+        "assets/content/weapons/ash12/textures/client_assets.bundle",
+        "cubemaps",
+        "shaders",
+        "assets/content/weapons/svu/svu_textures.bundle"
+      ]
+    },
+    {
+      "key": "assets/content/weapons/svu/svu_textures.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "assets/content/weapons/svu/svu_animations.bundle",
+      "dependencyKeys": [
+        "assets/content/weapons/ash12/textures/client_assets.bundle",
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "assets/content/weapons/svu/svu_sounds.bundle",
+      "dependencyKeys": [
+        "assets/content/audio/blendoptions/assets.bundle"
+      ]
+    },
+    {
+      "key": "assets/content/weapons/svu/bipod_tskib_svu_std.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "cubemaps",
+        "shaders",
+        "assets/content/weapons/svu/svu_assets.bundle"
+      ]
+    },
+    {
+      "key": "assets/content/weapons/krag/weapon_springfield_m1892_krag_container.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "assets/content/audio/banks/mosin.bundle",
+        "assets/content/audio/banks/sv-98.bundle",
+        "assets/content/audio/blendoptions/assets.bundle",
+        "assets/content/audio/weapons/ak74.bundle",
+        "assets/content/audio/weapons/generic",
+        "assets/content/audio/weapons/mosin/instr/mosin_round_load_snd",
+        "assets/content/audio/weapons/mr133.bundle",
+        "assets/content/audio/weapons/sks.bundle",
+        "assets/content/audio/weapons/sv98.bundle",
+        "assets/content/weapons/additional_hands/client_assets.bundle",
+        "assets/content/weapons/animations/simple_animations.bundle",
+        "assets/content/weapons/animations/spirit_animations.bundle",
+        "assets/content/weapons/krag/krag_assets.bundle",
+        "assets/content/weapons/krag/krag_textures.bundle",
+        "assets/content/weapons/weapon_root_anim_fix.bundle",
+        "assets/content/weapons/wip/kibas tuning prefabs/muzzlejets_templates/default_assets.bundle",
+        "assets/systems/effects/heathaze/defaultheathaze.bundle",
+        "assets/systems/effects/muzzleflash/muzzleflash.bundle",
+        "assets/systems/effects/smoke.bundle",
+        "cubemaps",
+        "shaders",
+        "assets/content/weapons/krag/krag_sounds.bundle"
+      ]
+    },
+    {
+      "key": "assets/content/weapons/krag/krag_assets.bundle",
+      "dependencyKeys": [
+        "assets/content/weapons/krag/krag_textures.bundle",
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "assets/content/weapons/krag/krag_textures.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "assets/content/items/mods/magazines/mag_springfield_m1892_krag_762x63_5.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "assets/content/weapons/krag/krag_sounds.bundle",
+      "dependencyKeys": [
+        "assets/content/audio/blendoptions/assets.bundle"
+      ]
+    },
+    {
+      "key": "mag_md98_9x19_20.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "weapon_pfannl_kolibri_27x9_container.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "assets/content/audio/banks/glock17.bundle",
+        "assets/content/audio/blendoptions/assets.bundle",
+        "assets/content/audio/weapons/ak74.bundle",
+        "assets/content/audio/weapons/generic",
+        "assets/content/audio/weapons/glock17.bundle",
+        "assets/content/audio/weapons/grach.bundle",
+        "assets/content/audio/weapons/kedr.bundle",
+        "assets/content/audio/weapons/mpx.bundle",
+        "assets/content/audio/weapons/pm.bundle",
+        "assets/content/weapons/additional_hands/client_assets.bundle",
+        "assets/content/weapons/animations/simple_animations.bundle",
+        "assets/content/weapons/animations/spirit_animations.bundle",
+        "kolibri_assets.bundle",
+        "kolibri_textures.bundle",
+        "assets/content/weapons/glock18c/client_assets.bundle",
+        "assets/content/weapons/weapon_root_anim_fix.bundle",
+        "assets/content/weapons/wip/kibas tuning prefabs/muzzlejets_templates/default_assets.bundle",
+        "assets/systems/effects/heathaze/defaultheathaze.bundle",
+        "assets/systems/effects/muzzleflash/muzzleflash.bundle",
+        "assets/systems/effects/smoke.bundle",
+        "cubemaps",
+        "shaders",
+        "kolibri_sounds.bundle"
+      ]
+    },
+    {
+      "key": "kolibri_assets.bundle",
+      "dependencyKeys": [
+        "kolibri_textures.bundle",
+        "cubemaps",
+        "shaders"
+      ]
+    },
+    {
+      "key": "kolibri_textures.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "mag_pfannl_kolibri_27x9_6.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "cubemaps",
+        "shaders",
+        "kolibri_textures.bundle"
+      ]
+    },
+    {
+      "key": "kolibri_sounds.bundle",
+      "dependencyKeys": [
+        "assets/content/audio/blendoptions/assets.bundle"
+      ]
+    },
+    {
+      "key": "weapon_imbel_ia2_556x45_container.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "assets/content/audio/banks/m4a1.bundle",
+        "assets/content/audio/banks/rsass.bundle",
+        "assets/content/audio/blendoptions/assets.bundle",
+        "assets/content/audio/weapons/ak74.bundle",
+        "assets/content/audio/weapons/generic",
+        "assets/content/audio/weapons/m4a1.bundle",
+        "assets/content/audio/weapons/mpx.bundle",
+        "assets/content/weapons/additional_hands/client_assets.bundle",
+        "assets/content/weapons/animations/simple_animations.bundle",
+        "assets/content/weapons/animations/spirit_animations.bundle",
+        "assets/content/weapons/scar/client_assets.bundle",
+        "assets/content/weapons/scar/textures/client_assets.bundle",
+        "assets/content/weapons/weapon_root_anim_fix.bundle",
+        "assets/content/weapons/wip/kibas tuning prefabs/muzzlejets_templates/default_assets.bundle",
+        "assets/systems/effects/heathaze/defaultheathaze.bundle",
+        "assets/systems/effects/muzzleflash/muzzleflash.bundle",
+        "assets/systems/effects/smoke.bundle",
+        "cubemaps",
+        "shaders",
+        "ia2_assets.bundle",
+        "ia2_animations.bundle"
+      ]
+    },
+    {
+      "key": "ia2/stock_mk16_fn_scar_folding_stock_fde.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "assets/content/weapons/scar/client_assets.bundle",
+        "assets/content/weapons/scar/textures/client_assets.bundle",
+        "cubemaps",
+        "shaders",
+        "ia2_assets.bundle"
+      ]
+    },
+    {
+      "key": "pistolgrip_ia2_imbel_std.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "assets/content/items/mods/pistol grips/pistolgrip_ar15_colt_a2_gloss_nrm",
+        "assets/content/items/mods/pistol grips/pistolgrip_ar15_colt_a2_mesh",
+        "cubemaps",
+        "shaders",
+        "ia2_assets.bundle"
+      ]
+    },
+    {
+      "key": "barrel_ia2_imbel_std.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "assets/systems/effects/smoke.bundle",
+        "cubemaps",
+        "shaders",
+        "ia2_assets.bundle"
+      ]
+    },
+    {
+      "key": "muzzle_ia2_imbel_std.bundle",
+      "dependencyKeys": [
+        "assets/commonassets/physics/physicsmaterials.bundle",
+        "assets/systems/effects/smoke.bundle",
+        "cubemaps",
+        "shaders",
+        "ia2_assets.bundle"
+      ]
+    },
+    {
+      "key": "ia2_assets.bundle",
+      "dependencyKeys": [
+        "assets/content/weapons/scar/textures/client_assets.bundle",
+        "cubemaps",
+        "shaders",
+        "ia2_textures.bundle"
+      ]
+    },
+    {
+      "key": "ia2_textures.bundle",
+      "dependencyKeys": []
+    },
+    {
+      "key": "ia2_animations.bundle",
+      "dependencyKeys": [
+        "assets/content/weapons/scar/textures/client_assets.bundle",
+        "cubemaps",
+        "shaders"
+      ]
+    }
+  ]
+}

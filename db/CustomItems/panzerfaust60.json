@@ -1,0 +1,131 @@
+{
+  "49da5963270fbce0e58be6cf": {
+    "itemTplToClone": "676bf44c5539167c3603e869",
+    "parentId": "67446d4f04141c10630604e7",
+    "handbookParentId": "5b5f79eb86f77447ed5636b7",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "assets/content/weapons/panzerfaust60/weapon_hasag_panzerfaust_60_container.bundle",
+        "rcid": ""
+      },
+      "BackgroundColor": "black",
+      "Weight": 3.2,
+      "Width": 5,
+      "Height": 1,
+      "Ergonomics": 30,
+      "RecoilForceUp": 120,
+      "RecoilForceBack": 100,
+      "bEffDist": 60,
+      "SightingRange": 80,
+      "IronSightRange": 60,
+      "IsOneoff": false,
+      "ReloadMode": "OnlyBarrel",
+      "CanSellOnRagfair": false,
+      "ammoCaliber": "Caliber725",
+      "defAmmo": "ab0d9be6efb7e882064ecb4e",
+      "Chambers": [
+        {
+          "_id": "7019a2f18ae1e42777169e70",
+          "_mergeSlotWithChildren": false,
+          "_name": "patron_in_weapon",
+          "_parent": "49da5963270fbce0e58be6cf",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "ab0d9be6efb7e882064ecb4e"
+                ],
+                "MaxStackCount": 0
+              }
+            ]
+          },
+          "_proto": "55d4af244bdc2d962f8b4571",
+          "_required": false
+        }
+      ],
+      "Slots": [],
+      "ConflictingItems": []
+    },
+    "locales": {
+      "en": {
+        "name": "Panzerfaust 60 anti-tank grenade launcher",
+        "shortName": "PzF 60",
+        "description": "A disposable recoilless anti-tank launcher made by HASAG and fielded by the Wehrmacht from 1944, the most numerous model of the Panzerfaust family. A 134 g black powder charge in the steel tube throws a 149 mm shaped-charge warhead at about 45 m/s; the folding leaf sight has windows for 30, 60 and 80 meters. Pull the safety pin, raise the sight, push the slider to FEUER and press the firing bar. Nobody behind you: the fire jet from the rear of the tube is deadly for several meters. One warhead, one shot."
+      },
+      "po": {
+        "name": "Lançador antitanque Panzerfaust 60",
+        "shortName": "PzF 60",
+        "description": "Um lançador antitanque descartável e sem recuo, feito pela HASAG e usado pela Wehrmacht a partir de 1944, o modelo mais numeroso da família Panzerfaust. Uma carga de 134 g de pólvora negra no tubo de aço lança uma ogiva de carga oca de 149 mm a cerca de 45 m/s; a alça de mira dobrável tem janelas para 30, 60 e 80 metros. Tire o pino de segurança, levante a alça, empurre o cursor para FEUER e aperte a barra de disparo. Ninguém atrás de você: o jato de fogo da traseira do tubo mata a alguns metros. Uma ogiva, um tiro."
+      },
+      "ru": {
+        "name": "Противотанковый гранатомёт Panzerfaust 60",
+        "shortName": "PzF 60",
+        "description": "Одноразовый безоткатный противотанковый гранатомёт производства HASAG, состоявший на вооружении вермахта с 1944 года, самая массовая модель семейства Panzerfaust. Заряд из 134 г дымного пороха в стальной трубе выбрасывает 149-мм кумулятивную гранату со скоростью около 45 м/с; в складной прицельной планке есть окна на 30, 60 и 80 метров. Выдерни предохранительную чеку, подними прицел, сдвинь ползун на FEUER и нажми на спусковой рычаг. Никого сзади: струя пламени из трубы смертельна на несколько метров. Одна граната, один выстрел."
+      }
+    },
+    "fleaPriceRoubles": 120000,
+    "handbookPriceRoubles": 30000,
+    "addtoBots": false,
+    "addtoTraders": false,
+    "addtoSecureFilters": false
+  },
+  "ab0d9be6efb7e882064ecb4e": {
+    "itemTplToClone": "67446fdd752be02c220f27b3",
+    "parentId": "677ae5df4be46b83620bf055",
+    "handbookParentId": "5b47574386f77428ca22b33b",
+    "addCaliberToAllCloneLocations": false,
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "assets/content/weapons/panzerfaust60/patron_panzerfaust_60.bundle",
+        "rcid": ""
+      },
+      "Weight": 3.0,
+      "CanSellOnRagfair": false,
+      "Caliber": "Caliber725",
+      "InitialSpeed": 45,
+      "Damage": 420,
+      "PenetrationPower": 140,
+      "ArmorDamage": 450,
+      "FragmentsCount": 6,
+      "MinExplosionDistance": 0.5,
+      "MaxExplosionDistance": 4,
+      "ExplosionRadius": 3.0,
+      "ComputableUnitDamage": {
+        "x": 12,
+        "y": 50
+      },
+      "BackblastDistance": 3.5,
+      "BackblastDamage": {
+        "x": 200,
+        "y": 80
+      },
+      "BackBlastConeAngle": 35
+    },
+    "locales": {
+      "en": {
+        "name": "Panzerfaust 60 shaped-charge warhead",
+        "shortName": "PzF 60",
+        "description": "The 149 mm hollow-charge head of the Panzerfaust 60, about 0.8 kg of TNT and hexogen behind a thin steel cone, on a wooden tail boom with spring-steel fins that unfold in flight. Impact fuze. It only leaves the tube once."
+      },
+      "po": {
+        "name": "Ogiva de carga oca da Panzerfaust 60",
+        "shortName": "PzF 60",
+        "description": "A ogiva de carga oca de 149 mm da Panzerfaust 60: cerca de 0,8 kg de TNT e hexogênio atrás de um cone fino de aço, numa haste de madeira com aletas de mola que se abrem em voo. Espoleta de impacto. Só sai do tubo uma vez."
+      },
+      "ru": {
+        "name": "Кумулятивная граната Panzerfaust 60",
+        "shortName": "PzF 60",
+        "description": "149-мм кумулятивная головная часть Panzerfaust 60: около 0,8 кг смеси тротила и гексогена за тонкой стальной воронкой, на деревянном хвостовике с пружинными стабилизаторами, раскрывающимися в полёте. Ударный взрыватель. Из трубы выходит только один раз."
+      }
+    },
+    "fleaPriceRoubles": 8000,
+    "handbookPriceRoubles": 8000,
+    "addtoBots": false,
+    "addtoTraders": false,
+    "addtoSecureFilters": false,
+    "addtoStaticAmmo": false,
+    "addtoStaticLootContainers": false
+  }
+}

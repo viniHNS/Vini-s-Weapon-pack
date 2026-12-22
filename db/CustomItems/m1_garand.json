@@ -1,0 +1,180 @@
+{
+  "faec7bebaa64bf8f5ff33dfb": {
+    "itemTplToClone": "5aafa857e5b5b00018480968",
+    "parentId": "5447b6194bdc2d67278b4567",
+    "handbookParentId": "5b5f791486f774093f2ed3be",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "assets/content/weapons/m1garand/weapon_springfield_m1_garand_container.bundle",
+        "rcid": ""
+      },
+      "Weight": 4.28,
+      "Width": 5,
+      "Height": 1,
+      "Ergonomics": 34,
+      "RecoilForceUp": 148,
+      "RecoilForceBack": 285,
+      "RecoilCamera": 0.055,
+      "RecoilAngle": 90,
+      "CenterOfImpact": 0.058,
+      "Velocity": 4.0,
+      "SightingRange": 500,
+      "IronSightRange": 100,
+      "bEffDist": 500,
+      "bHearDist": 80,
+      "weapFireType": [
+        "single"
+      ],
+      "bFirerate": 700,
+      "SingleFireRate": 450,
+      "ReloadMode": "ExternalMagazine",
+      "isBoltCatch": true,
+      "BoltAction": false,
+      "MustBoltBeOpennedForExternalReload": true,
+      "MustBoltBeOpennedForInternalReload": false,
+      "AllowJam": true,
+      "AllowFeed": true,
+      "AllowMisfire": true,
+      "AllowSlide": true,
+      "BaseMalfunctionChance": 0.18,
+      "DurabilityBurnRatio": 1.1,
+      "CoolFactorGun": 2.592,
+      "ammoCaliber": "Caliber762x63",
+      "defAmmo": "472d144a8b50fcd4a23b484f",
+      "defMagType": "44f04a83ba37f6ce03afe8c5",
+      "Chambers": [
+        {
+          "_id": "81df709665aa1dd7742a021d",
+          "_mergeSlotWithChildren": false,
+          "_name": "patron_in_weapon",
+          "_parent": "faec7bebaa64bf8f5ff33dfb",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "472d144a8b50fcd4a23b484f",
+                  "9b75fda339030986366d60a0",
+                  "08c9452dddd67cd307a232cb"
+                ]
+              }
+            ]
+          },
+          "_proto": "55d4af244bdc2d962f8b4571",
+          "_required": false
+        }
+      ],
+      "Slots": [
+        {
+          "_id": "c2b96e0335472a38152868cd",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_magazine",
+          "_parent": "faec7bebaa64bf8f5ff33dfb",
+          "_props": {
+            "filters": [
+              {
+                "AnimationIndex": -1,
+                "Filter": [
+                  "44f04a83ba37f6ce03afe8c5"
+                ]
+              }
+            ]
+          },
+          "_proto": "55d30c394bdc2dae468b4577",
+          "_required": false
+        }
+      ],
+      "ConflictingItems": []
+    },
+    "locales": {
+      "en": {
+        "name": "Springfield M1 Garand .30-06 semi-automatic rifle",
+        "shortName": "M1 Garand",
+        "description": "The iconic American semi-automatic service rifle designed by John C. Garand and adopted in 1936. Gas-operated via a long-stroke piston and fed from the top with 8-round steel en-bloc clips that eject automatically with a metallic ping when empty. Built with an oiled American walnut stock, parkerized steel receiver, and adjustable aperture iron sights."
+      },
+      "po": {
+        "name": "Fuzil semiautomático Springfield M1 Garand",
+        "shortName": "M1 Garand",
+        "description": "O icônico fuzil semiautomático norte-americano projetado por John C. Garand e adotado em 1936. Operado a gás por pistão de curso longo e alimentado pelo topo com clipes metálicos en-bloc de 8 munições que ejetam automaticamente com um ping metálico ao término dos disparos. Construído com coronha em nogueira americana oleada, receptor em aço parkerizado e alça dióptrica ajustável."
+      },
+      "ru": {
+        "name": "Самозарядная винтовка Springfield M1 Garand",
+        "shortName": "M1 Garand",
+        "description": "Знаменитая американская самозарядная винтовка конструкции Джона Гаранда, принятая на вооружение в 1936 году. Автоматика с длинным ходом газового поршня и верхним заряжанием пачками (en-bloc) на 8 патронов, которые автоматически выбрасываются вверх со звонким металлическим щелчком после последнего выстрела. Ложа из промасленного американского ореха, фосфатированная ствольная коробка и регулируемый диоптрический прицел."
+      }
+    },
+    "fleaPriceRoubles": 62000,
+    "handbookPriceRoubles": 52000,
+    "addtoInventorySlots": [
+      "FirstPrimaryWeapon",
+      "SecondPrimaryWeapon"
+    ],
+    "addtoBots": false,
+    "addtoTraders": false,
+    "addtoSecureFilters": false
+  },
+  "44f04a83ba37f6ce03afe8c5": {
+    "itemTplToClone": "64b9e2037fdfb81df81e3c25",
+    "parentId": "5448bc234bdc2d3c308b4569",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "assets/content/items/mods/magazines/mag_m1_garand_8rd.bundle",
+        "rcid": ""
+      },
+      "Width": 1,
+      "Height": 1,
+      "Weight": 0.024,
+      "Ergonomics": 2,
+      "LoadUnloadModifier": -20,
+      "CheckTimeModifier": -15,
+      "magAnimationIndex": 0,
+      "ReloadMagType": "ExternalMagazine",
+      "VisibleAmmoRangesString": "1-8",
+      "Cartridges": [
+        {
+          "_id": "450464d338eee084278b34e3",
+          "_max_count": 8,
+          "_name": "cartridges",
+          "_parent": "44f04a83ba37f6ce03afe8c5",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "472d144a8b50fcd4a23b484f",
+                  "9b75fda339030986366d60a0",
+                  "08c9452dddd67cd307a232cb"
+                ]
+              }
+            ]
+          },
+          "_proto": "5748538b2459770af276a261"
+        }
+      ],
+      "ConflictingItems": []
+    },
+    "locales": {
+      "en": {
+        "name": "M1 Garand 8-round en-bloc clip",
+        "shortName": "Garand 8rd",
+        "description": "A stamped parkerized steel 8-round en-bloc clip for the M1 Garand rifle. Inserted directly into the internal magazine well from the top of the receiver and automatically ejected upward upon firing the eighth round."
+      },
+      "po": {
+        "name": "Clipe en-bloc de 8 munições M1 Garand",
+        "shortName": "Garand 8",
+        "description": "Clipe en-bloc de aço estampado parkerizado com capacidade para 8 cartuchos do fuzil M1 Garand. Inserido diretamente pelo topo do receptor e ejetado automaticamente para cima após o oitavo disparo."
+      },
+      "ru": {
+        "name": "Пачка M1 Garand на 8 патронов",
+        "shortName": "Garand 8",
+        "description": "Штампованная стальная пачка (en-bloc clip) на 8 патронов для винтовки M1 Garand. Вставляется сверху непосредственно в магазинную коробку и автоматически выбрасывается вверх после восьмого выстрела."
+      }
+    },
+    "fleaPriceRoubles": 1200,
+    "handbookPriceRoubles": 950,
+    "addtoBots": false,
+    "addtoTraders": false,
+    "addtoSecureFilters": true
+  }
+}

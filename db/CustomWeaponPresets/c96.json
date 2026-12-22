@@ -1,0 +1,31 @@
+{
+  "a0e268ef9213d99f37a5cf77": {
+    "_id": "a0e268ef9213d99f37a5cf77",
+    "_type": "Preset",
+    "_changeWeaponName": false,
+    "_name": "Mauser C96 Default",
+    "_parent": "244018f7e6fc3e81cc35edc9",
+    "_items": [
+      {
+        "_id": "244018f7e6fc3e81cc35edc9",
+        "_tpl": "eee4a4b7a1855af76e1dfcf4",
+        "upd": {
+          "Repairable": {
+            "Durability": 100,
+            "MaxDurability": 100
+          },
+          "FireMode": {
+            "FireMode": "single"
+          }
+        }
+      },
+      {
+        "_id": "8e3e1b54c1fa433a9e0350ae",
+        "_tpl": "2125e4c53ef7ef84dc775304",
+        "parentId": "244018f7e6fc3e81cc35edc9",
+        "slotId": "mod_magazine"
+      }
+    ],
+    "_encyclopedia": "eee4a4b7a1855af76e1dfcf4"
+  }
+}

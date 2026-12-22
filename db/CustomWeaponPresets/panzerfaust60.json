@@ -1,0 +1,31 @@
+{
+  "e4a1bdfbcb28bf6a4928e6fd": {
+    "_id": "e4a1bdfbcb28bf6a4928e6fd",
+    "_type": "Preset",
+    "_changeWeaponName": false,
+    "_name": "Panzerfaust 60 Default",
+    "_parent": "87a87125e6c10f64c0290643",
+    "_items": [
+      {
+        "_id": "87a87125e6c10f64c0290643",
+        "_tpl": "49da5963270fbce0e58be6cf",
+        "upd": {
+          "Repairable": {
+            "Durability": 100,
+            "MaxDurability": 100
+          },
+          "FireMode": {
+            "FireMode": "single"
+          }
+        }
+      },
+      {
+        "_id": "b7df93d1c74c58a6098f1b71",
+        "_tpl": "ab0d9be6efb7e882064ecb4e",
+        "parentId": "87a87125e6c10f64c0290643",
+        "slotId": "patron_in_weapon"
+      }
+    ],
+    "_encyclopedia": "49da5963270fbce0e58be6cf"
+  }
+}

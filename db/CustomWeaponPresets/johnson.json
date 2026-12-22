@@ -1,0 +1,31 @@
+{
+  "f25bed935ee3dc7087252f45": {
+    "_id": "f25bed935ee3dc7087252f45",
+    "_type": "Preset",
+    "_changeWeaponName": false,
+    "_name": "Johnson M1941 Default",
+    "_parent": "f4366c762ba16b5d5d0d1ca2",
+    "_items": [
+      {
+        "_id": "f4366c762ba16b5d5d0d1ca2",
+        "_tpl": "ebb8c8db25b953b7f2ad6c0d",
+        "upd": {
+          "Repairable": {
+            "Durability": 100,
+            "MaxDurability": 100
+          },
+          "FireMode": {
+            "FireMode": "single"
+          }
+        }
+      },
+      {
+        "_id": "ba5801ddde1554810d4f9ac1",
+        "_tpl": "fee2a86a641ddbed4fccbf5f",
+        "parentId": "f4366c762ba16b5d5d0d1ca2",
+        "slotId": "mod_magazine"
+      }
+    ],
+    "_encyclopedia": "ebb8c8db25b953b7f2ad6c0d"
+  }
+}

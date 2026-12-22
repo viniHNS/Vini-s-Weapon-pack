@@ -1,0 +1,173 @@
+{
+  "2024b599dc5f3e4d090da684": {
+    "itemTplToClone": "5ea03f7400685063ec28bfa8",
+    "parentId": "5447b5e04bdc2d62278b4567",
+    "handbookParentId": "5b5f796a86f774093f2ed3c0",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "weapon_mp40_9x19_container.bundle",
+        "rcid": ""
+      },
+      "ExaminedByDefault": true,
+      "Slots": [
+        {
+          "_id": "a2a32b1201b1be0ebda1ebb3",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_magazine",
+          "_parent": "2024b599dc5f3e4d090da684",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "7d39745db5ba3fcbc757d390"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c394bdc2dae468b4577",
+          "_required": false
+        }
+      ],
+      "Chambers": [
+        {
+          "_id": "42d361645376da60106d50bc",
+          "_mergeSlotWithChildren": false,
+          "_name": "patron_in_weapon",
+          "_parent": "2024b599dc5f3e4d090da684",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5efb0da7a29a85116f6ea05f",
+                  "5c3df7d588a4501f290594e5",
+                  "58864a4f2459770fcc257101",
+                  "56d59d3ad2720bdb418b4577",
+                  "5c925fa22e221601da359b7b",
+                  "5a3c16fe86f77452b62de32a",
+                  "5efb0e16aeb21837e749c7ff",
+                  "5c0d56a986f774449d5de529",
+                  "64b7bbb74b75259c590fa897"
+                ]
+              }
+            ]
+          },
+          "_proto": "55d4af244bdc2d962f8b4571",
+          "_required": false
+        }
+      ],
+      "Weight": 3.75,
+      "Width": 4,
+      "Height": 1,
+      "Ergonomics": 40,
+      "RecoilForceUp": 60,
+      "RecoilForceBack": 250,
+      "RecolDispersion": 8,
+      "CameraSnap": 3.5,
+      "DeviationMax": 10,
+      "BaseMalfunctionChance": 0,
+      "CenterOfImpact": 0.25,
+      "ammoCaliber": "Caliber9x19PARA",
+      "defAmmo": "56d59d3ad2720bdb418b4577",
+      "defMagType": "7d39745db5ba3fcbc757d390",
+      "bFirerate": 550,
+      "weapFireType": [
+        "fullauto"
+      ],
+      "AllowFeed": false,
+      "AllowJam": false,
+      "AllowMisfire": false,
+      "AllowSlide": false,
+      "AllowOverheat": false
+    },
+    "fleaPriceRoubles": 18000,
+    "handbookPriceRoubles": 18000,
+    "addtoTraders": false,
+    "addtoSecureFilters": false,
+    "locales": {
+      "en": {
+        "name": "MP 40 9x19 submachine gun",
+        "shortName": "MP 40",
+        "description": "A German 9x19 Parabellum open-bolt submachine gun developed by Erma from the MP 38 and adopted in 1940. Made largely of stamped steel and Bakelite, with a fixed 251 mm barrel, an underfolding stock and a slow, controllable rate of fire, it became one of the most recognizable weapons of the Second World War. The magazine housing is the proper place for the support hand: gripping the long single-feed magazine was known to cause stoppages."
+      },
+      "po": {
+        "name": "Submetralhadora MP 40 9x19",
+        "shortName": "MP 40",
+        "description": "Submetralhadora alemã em 9x19 Parabellum, de ferrolho aberto, desenvolvida pela Erma a partir da MP 38 e adotada em 1940. Feita em grande parte de aço estampado e baquelite, com cano padrão de 251 mm, coronha rebatível por baixo e cadência lenta e controlável, tornou-se uma das armas mais reconhecíveis da Segunda Guerra Mundial. A mão de apoio vai no alojamento do carregador: segurar o carregador longo de alimentação única causava panes."
+      },
+      "ru": {
+        "name": "Пистолет-пулемёт MP 40 9x19",
+        "shortName": "MP 40",
+        "description": "Немецкий пистолет-пулемёт под патрон 9x19 Parabellum со стрельбой с открытого затвора, разработанный фирмой Erma на основе MP 38 и принятый на вооружение в 1940 году. Изготовлен в основном из штампованной стали и бакелита, имеет штатный ствол 251 мм, складывающийся вниз приклад и невысокий, хорошо управляемый темп стрельбы. Поддерживающая рука должна держать горловину магазина: хват за длинный однорядный на выходе магазин приводил к задержкам."
+      }
+    }
+  },
+  "7d39745db5ba3fcbc757d390": {
+    "itemTplToClone": "5ea034eb5aad6446a939737b",
+    "parentId": "5448bc234bdc2d3c308b4569",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "mag_mp40_9x19_32.bundle",
+        "rcid": ""
+      },
+      "ExaminedByDefault": true,
+      "Cartridges": [
+        {
+          "_id": "d932d295f240ebadb8743f0c",
+          "_max_count": 32,
+          "_name": "cartridges",
+          "_parent": "7d39745db5ba3fcbc757d390",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5efb0da7a29a85116f6ea05f",
+                  "5c3df7d588a4501f290594e5",
+                  "58864a4f2459770fcc257101",
+                  "56d59d3ad2720bdb418b4577",
+                  "5c925fa22e221601da359b7b",
+                  "5a3c16fe86f77452b62de32a",
+                  "5efb0e16aeb21837e749c7ff",
+                  "5c0d56a986f774449d5de529",
+                  "64b7bbb74b75259c590fa897"
+                ]
+              }
+            ]
+          },
+          "_proto": "5748538b2459770af276a261"
+        }
+      ],
+      "Weight": 0.22,
+      "Width": 1,
+      "Height": 2,
+      "ExtraSizeDown": 1,
+      "Ergonomics": -2,
+      "LoadUnloadModifier": 0,
+      "CheckTimeModifier": 0,
+      "MalfunctionChance": 0,
+      "magAnimationIndex": 1
+    },
+    "fleaPriceRoubles": 2600,
+    "handbookPriceRoubles": 2600,
+    "addtoTraders": false,
+    "addtoSecureFilters": false,
+    "locales": {
+      "en": {
+        "name": "MP 40 9x19 32-round magazine",
+        "shortName": "MP 40 32",
+        "description": "The standard 32-round double-stack, single-feed box magazine for the MP 40."
+      },
+      "po": {
+        "name": "Carregador de 32 cartuchos 9x19 para MP 40",
+        "shortName": "MP 40 32",
+        "description": "O carregador padrão de 32 cartuchos da MP 40, de fila dupla e alimentação única."
+      },
+      "ru": {
+        "name": "Магазин на 32 патрона 9x19 для MP 40",
+        "shortName": "MP 40 32",
+        "description": "Стандартный коробчатый магазин на 32 патрона для MP 40, двухрядный с однорядным выходом."
+      }
+    }
+  }
+}

@@ -1,0 +1,192 @@
+{
+  "ebb8c8db25b953b7f2ad6c0d": {
+    "itemTplToClone": "574d967124597745970e7c94",
+    "parentId": "5447b6194bdc2d67278b4567",
+    "handbookParentId": "5b5f791486f774093f2ed3be",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "assets/content/weapons/johnson/weapon_johnson_m1941_762x63_container.bundle",
+        "rcid": ""
+      },
+      "Weight": 4.31,
+      "Width": 5,
+      "Height": 1,
+      "ExtraSizeLeft": 0,
+      "ExtraSizeRight": 0,
+      "ExtraSizeUp": 0,
+      "ExtraSizeDown": 0,
+      "Ergonomics": 34,
+      "RecoilForceUp": 133,
+      "RecoilForceBack": 265,
+      "RecoilCamera": 0.055,
+      "RecoilAngle": 90,
+      "CenterOfImpact": 0.075,
+      "Velocity": 1.1,
+      "IronSightRange": 100,
+      "SightingRange": 500,
+      "bEffDist": 500,
+      "bHearDist": 80,
+      "bFirerate": 600,
+      "SingleFireRate": 450,
+      "BaseMalfunctionChance": 0.2,
+      "DurabilityBurnRatio": 1.1,
+      "CoolFactorGun": 2.592,
+      "weapClass": "marksmanRifle",
+      "weapUseType": "primary",
+      "weapFireType": [
+        "single"
+      ],
+      "ReloadMode": "InternalMagazine",
+      "BoltAction": false,
+      "isBoltCatch": true,
+      "isChamberLoad": true,
+      "MustBoltBeOpennedForInternalReload": true,
+      "MustBoltBeOpennedForExternalReload": false,
+      "AllowJam": true,
+      "AllowFeed": true,
+      "AllowMisfire": true,
+      "AllowSlide": true,
+      "ammoCaliber": "Caliber762x63",
+      "defAmmo": "472d144a8b50fcd4a23b484f",
+      "defMagType": "fee2a86a641ddbed4fccbf5f",
+      "Chambers": [
+        {
+          "_id": "cfc5041cdd35fd98d6f43cc5",
+          "_mergeSlotWithChildren": false,
+          "_name": "patron_in_weapon",
+          "_parent": "ebb8c8db25b953b7f2ad6c0d",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "472d144a8b50fcd4a23b484f",
+                  "9b75fda339030986366d60a0",
+                  "08c9452dddd67cd307a232cb"
+                ]
+              }
+            ]
+          },
+          "_proto": "55d4af244bdc2d962f8b4571",
+          "_required": false
+        }
+      ],
+      "Slots": [
+        {
+          "_id": "0fdac6a43dfa93e099791b2f",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_magazine",
+          "_parent": "ebb8c8db25b953b7f2ad6c0d",
+          "_props": {
+            "filters": [
+              {
+                "AnimationIndex": -1,
+                "Filter": [
+                  "fee2a86a641ddbed4fccbf5f"
+                ],
+                "locked": true
+              }
+            ]
+          },
+          "_proto": "55d30c394bdc2dae468b4577",
+          "_required": true
+        }
+      ],
+      "ConflictingItems": []
+    },
+    "locales": {
+      "en": {
+        "name": "Johnson M1941 .30-06 semi-automatic rifle",
+        "shortName": "M1941",
+        "description": "A short-recoil semi-automatic rifle designed by Melvin M. Johnson Jr., a Boston lawyer and Marine Corps Reserve captain, and built by Cranston Arms in Rhode Island. It lost the U.S. Army trials to the M1 Garand and went into production in 1941 for the Netherlands East Indies; after Java fell, about 750 of the rifles held back in the United States went to the Marine paratroopers in the Pacific. The barrel recoils locked to an eight-lug rotating bolt, then stops while the bolt unlocks and carries on alone. The 10-round rotary magazine is fixed under the receiver and is loaded one round at a time through a spring gate on the right side with the bolt closed, so it can be topped off at any moment. After the last shot the bolt stays open."
+      },
+      "po": {
+        "name": "Fuzil semiautomático Johnson M1941 .30-06",
+        "shortName": "M1941",
+        "description": "Fuzil semiautomático de recuo curto projetado por Melvin M. Johnson Jr., advogado de Boston e capitão da Reserva dos Fuzileiros Navais dos EUA, e fabricado pela Cranston Arms, em Rhode Island. Perdeu os testes do Exército dos EUA para o M1 Garand e entrou em produção em 1941 por encomenda das Índias Orientais Holandesas; com a queda de Java, cerca de 750 dos fuzis retidos nos EUA foram para os paraquedistas dos Fuzileiros no Pacífico. O cano recua travado a um ferrolho rotativo de oito ressaltos e para, enquanto o ferrolho destrava e segue sozinho. O carregador rotativo de 10 tiros é fixo sob o receptor e se carrega bala a bala por uma tampa com mola no lado direito, com o ferrolho fechado, então dá para completá-lo a qualquer momento. Depois do último tiro o ferrolho fica aberto."
+      },
+      "ru": {
+        "name": "Самозарядная винтовка Johnson M1941 .30-06",
+        "shortName": "M1941",
+        "description": "Самозарядная винтовка с коротким ходом ствола, созданная бостонским юристом и капитаном резерва Корпуса морской пехоты США Мелвином М. Джонсоном-младшим и выпускавшаяся фирмой Cranston Arms в Род-Айленде. Проиграла армейские испытания винтовке M1 Garand и пошла в производство в 1941 году по заказу Нидерландской Ост-Индии; после падения Явы около 750 винтовок, оставшихся в США, получили парашютисты морской пехоты на Тихом океане. Ствол откатывается сцепленным с поворотным затвором на восемь боевых упоров, затем останавливается, а затвор отпирается и продолжает движение один. Несъёмный барабанный магазин на 10 патронов расположен под ствольной коробкой и снаряжается по одному патрону через подпружиненную крышку справа при закрытом затворе, поэтому его можно дозаряжать в любой момент. После последнего выстрела затвор остаётся открытым."
+      }
+    },
+    "fleaPriceRoubles": 67600,
+    "handbookPriceRoubles": 56700,
+    "addtoInventorySlots": [
+      "FirstPrimaryWeapon",
+      "SecondPrimaryWeapon"
+    ],
+    "addtoBots": false,
+    "addtoTraders": false,
+    "addtoSecureFilters": false
+  },
+  "fee2a86a641ddbed4fccbf5f": {
+    "itemTplToClone": "587df3a12459772c28142567",
+    "parentId": "5448bc234bdc2d3c308b4569",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "assets/content/items/mods/magazines/mag_johnson_m1941_762x63_10.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.0,
+      "Ergonomics": 0,
+      "Width": 1,
+      "Height": 1,
+      "ItemSound": "mag_metal",
+      "LoadUnloadModifier": 0,
+      "CheckTimeModifier": 0,
+      "MalfunctionChance": 0.0,
+      "ReloadMagType": "InternalMagazine",
+      "VisibleAmmoRangesString": "1-3",
+      "Cartridges": [
+        {
+          "_id": "60941e1d704ba649697cf9da",
+          "_max_count": 10,
+          "_name": "cartridges",
+          "_parent": "fee2a86a641ddbed4fccbf5f",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "472d144a8b50fcd4a23b484f",
+                  "9b75fda339030986366d60a0",
+                  "08c9452dddd67cd307a232cb"
+                ]
+              }
+            ]
+          },
+          "_proto": "5748538b2459770af276a261"
+        }
+      ],
+      "ConflictingItems": [],
+      "CanSellOnRagfair": false,
+      "RaidModdable": false,
+      "ToolModdable": false
+    },
+    "locales": {
+      "en": {
+        "name": "Johnson M1941 10-round rotary magazine",
+        "shortName": "M1941",
+        "description": "The rotary magazine of the Johnson M1941 is part of the rifle. The rounds lie in a ring around a spring-loaded follower, parallel to the barrel, and go in one at a time through the gate on the right side of the receiver."
+      },
+      "po": {
+        "name": "Carregador rotativo de 10 tiros do Johnson M1941",
+        "shortName": "M1941",
+        "description": "O carregador rotativo do Johnson M1941 faz parte do fuzil. As balas ficam num anel em volta de um seguidor com mola, paralelas ao cano, e entram uma a uma pela tampa no lado direito do receptor."
+      },
+      "ru": {
+        "name": "Барабанный магазин на 10 патронов для Johnson M1941",
+        "shortName": "M1941",
+        "description": "Барабанный магазин Johnson M1941 — часть винтовки. Патроны лежат кольцом вокруг подпружиненного подавателя, параллельно стволу, и вставляются по одному через крышку справа на ствольной коробке."
+      }
+    },
+    "fleaPriceRoubles": 1000,
+    "handbookPriceRoubles": 1000,
+    "addtoBots": false,
+    "addtoTraders": false,
+    "addtoSecureFilters": false
+  }
+}

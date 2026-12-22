@@ -1,0 +1,31 @@
+{
+  "8f0cac64cbbafd6a810aa97d": {
+    "_id": "8f0cac64cbbafd6a810aa97d",
+    "_type": "Preset",
+    "_changeWeaponName": false,
+    "_name": "MP 40",
+    "_encyclopedia": "2024b599dc5f3e4d090da684",
+    "_parent": "a0f5fad37b179455ef36597d",
+    "_items": [
+      {
+        "_id": "a0f5fad37b179455ef36597d",
+        "_tpl": "2024b599dc5f3e4d090da684",
+        "upd": {
+          "Repairable": {
+            "Durability": 100,
+            "MaxDurability": 100
+          },
+          "FireMode": {
+            "FireMode": "fullauto"
+          }
+        }
+      },
+      {
+        "_id": "6cea56992fe98b840c739d7b",
+        "_tpl": "7d39745db5ba3fcbc757d390",
+        "parentId": "a0f5fad37b179455ef36597d",
+        "slotId": "mod_magazine"
+      }
+    ]
+  }
+}

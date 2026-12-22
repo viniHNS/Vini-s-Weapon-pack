@@ -1,0 +1,69 @@
+{
+  "5935c25fb3acc3127c3d8cd9": {
+    "items": [
+      {
+        "_id": "2c69f9ad9154e664ffc57a50",
+        "_tpl": "e62efe0c53eefa1c49e0e766",
+        "upd": {
+          "Repairable": {
+            "Durability": 100,
+            "MaxDurability": 100
+          },
+          "FireMode": {
+            "FireMode": "single"
+          },
+          "Foldable": {
+            "Folded": false
+          },
+          "UnlimitedCount": true,
+          "StackObjectsCount": 999999
+        },
+        "parentId": "hideout",
+        "slotId": "hideout"
+      },
+      {
+        "_id": "38a3686159e747f641e791de",
+        "_tpl": "c4c172ba8cc9b9b69e7fd807",
+        "parentId": "2c69f9ad9154e664ffc57a50",
+        "slotId": "mod_pistol_grip"
+      },
+      {
+        "_id": "47635968af914f4c28a7869a",
+        "_tpl": "61840bedd92c473c77021635",
+        "parentId": "2c69f9ad9154e664ffc57a50",
+        "slotId": "mod_magazine"
+      },
+      {
+        "_id": "31a06fc29becae035d7a2ba0",
+        "_tpl": "47453e81111ba551208a8e30",
+        "parentId": "2c69f9ad9154e664ffc57a50",
+        "slotId": "mod_stock"
+      },
+      {
+        "_id": "5f6dd02223c4522601c82928",
+        "_tpl": "c9f2792d07a21e03266f9371",
+        "parentId": "2c69f9ad9154e664ffc57a50",
+        "slotId": "mod_barrel"
+      },
+      {
+        "_id": "79fd62c18285bc27aa8419ed",
+        "_tpl": "0f93e911cb7aef61dcceebaf",
+        "parentId": "5f6dd02223c4522601c82928",
+        "slotId": "mod_muzzle"
+      }
+    ],
+    "barter_scheme": {
+      "2c69f9ad9154e664ffc57a50": [
+        [
+          {
+            "count": 650,
+            "_tpl": "5696686a4bdc2da3298b456a"
+          }
+        ]
+      ]
+    },
+    "loyal_level_items": {
+      "2c69f9ad9154e664ffc57a50": 2
+    }
+  }
+}

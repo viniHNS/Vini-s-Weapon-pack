@@ -1,0 +1,89 @@
+{
+  "cb6e944c102c936e3a50e77b": {
+    "itemTplToClone": "61f7c9e189e6fb1a5e3ea78d",
+    "parentId": "5447b6094bdc2dc3278b4567",
+    "handbookParentId": "5b5f794b86f77409407a7f92",
+    "handbookPriceRoubles": 47000,
+    "fleaPriceRoubles": 67000,
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "weapon_remington_rolling_block_1163x53r_container.bundle",
+        "rcid": ""
+      },
+      "ammoCaliber": "Caliber1163x53R",
+      "defAmmo": "a2706c278469074839aad6b0",
+      "Chambers": [
+        {
+          "_id": "509a4688669884c8220711cd",
+          "_mergeSlotWithChildren": false,
+          "_name": "patron_in_weapon_000",
+          "_parent": "cb6e944c102c936e3a50e77b",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "a2706c278469074839aad6b0",
+                  "9d192e1e08e9cdec89c586b4",
+                  "b95bf5b62d684bc1a5666f54",
+                  "1a1ce7b91d8f4d47e299b78a",
+                  "8d02a933231150ef18c66c1b",
+                  "4c22baa7918ff03793b0a92f"
+                ]
+              }
+            ]
+          },
+          "_proto": "55d4af244bdc2d962f8b4571",
+          "_required": false
+        }
+      ],
+      "Slots": [],
+      "weapFireType": [
+        "single"
+      ],
+      "weapClass": "marksmanRifle",
+      "ReloadMode": "OnlyBarrel",
+      "isChamberLoad": true,
+      "BoltAction": false,
+      "isBoltCatch": false,
+      "Width": 6,
+      "Height": 1,
+      "Weight": 4.2,
+      "Ergonomics": 14,
+      "RecoilForceUp": 320,
+      "RecoilForceBack": 870,
+      "RecoilCamera": 0.07,
+      "CenterOfImpact": 0.1,
+      "Velocity": 0,
+      "IronSightRange": 100,
+      "SightingRange": 500,
+      "bFirerate": 9,
+      "SingleFireRate": 450,
+      "CanQueueSecondShot": true,
+      "HeatFactorGun": 0.89,
+      "CoolFactorGunMods": 0.96
+    },
+    "locales": {
+      "en": {
+        "name": "Remington No. 1 Rolling Block .45-70 single-shot rifle",
+        "shortName": "Rolling Block",
+        "description": "The Remington No. 1 Rolling Block, the single-shot breech-loading rifle that armies and hunters around the world used from the late 1860s. The hammer must be at full cock before the breechblock can be rolled back to load and eject the case. Chambered here in .45-70 Government: one round at a time and a slow reload, but it hits hard and stays accurate at range."
+      },
+      "po": {
+        "name": "Fuzil Remington No. 1 Rolling Block .45-70 de tiro único",
+        "shortName": "Rolling Block",
+        "description": "O Remington No. 1 Rolling Block, o fuzil de retrocarga e tiro único que exércitos e caçadores do mundo todo usaram a partir do fim da década de 1860. O cão precisa estar totalmente armado para o bloco da culatra poder rolar para trás, carregar e ejetar o estojo. Aqui em .45-70 Government: um tiro por vez e recarga lenta, mas bate forte e mantém a precisão a distância."
+      },
+      "ru": {
+        "name": "Однозарядная винтовка Remington No. 1 Rolling Block .45-70",
+        "shortName": "Rolling Block",
+        "description": "Remington No. 1 Rolling Block — однозарядная винтовка с заряжанием с казённой части, которой с конца 1860-х годов пользовались армии и охотники по всему миру. Курок должен быть взведён до упора, только тогда затвор-блок можно откатить назад, чтобы зарядить патрон и извлечь гильзу. Здесь она под патрон .45-70 Government: один выстрел за раз и медленная перезарядка, зато бьёт сильно и остаётся точной на дистанции."
+      }
+    },
+    "addtoInventorySlots": [
+      "FirstPrimaryWeapon",
+      "SecondPrimaryWeapon"
+    ],
+    "addtoTraders": false
+  }
+}

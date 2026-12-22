@@ -1,0 +1,31 @@
+{
+  "2a06c0c2f242a5dc0bfe9cb2": {
+    "_id": "2a06c0c2f242a5dc0bfe9cb2",
+    "_type": "Preset",
+    "_changeWeaponName": false,
+    "_name": "Springfield M1892 Krag Default",
+    "_parent": "9a5ce2ecbec30d1bcb8bfc2e",
+    "_items": [
+      {
+        "_id": "9a5ce2ecbec30d1bcb8bfc2e",
+        "_tpl": "ca85352495d75cbdeeec7bf2",
+        "upd": {
+          "Repairable": {
+            "Durability": 100,
+            "MaxDurability": 100
+          },
+          "FireMode": {
+            "FireMode": "single"
+          }
+        }
+      },
+      {
+        "_id": "6750f8eea718df619379d33f",
+        "_tpl": "618cb79a66bc9700b012ad4a",
+        "parentId": "9a5ce2ecbec30d1bcb8bfc2e",
+        "slotId": "mod_magazine"
+      }
+    ],
+    "_encyclopedia": "ca85352495d75cbdeeec7bf2"
+  }
+}

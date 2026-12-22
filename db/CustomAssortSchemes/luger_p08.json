@@ -1,0 +1,86 @@
+{
+  "54cb50c76803fa8b248b4571": {
+    "items": [
+      {
+        "_id": "0aba69e3f2be27abd336b3b0",
+        "_tpl": "f675dd839b3db213cdb41796",
+        "parentId": "hideout",
+        "slotId": "hideout",
+        "upd": {
+          "StackObjectsCount": 999999,
+          "UnlimitedCount": true,
+          "Repairable": {
+            "Durability": 100,
+            "MaxDurability": 100
+          },
+          "FireMode": {
+            "FireMode": "single"
+          }
+        }
+      },
+      {
+        "_id": "4c7d5211ef775ab85736c191",
+        "_tpl": "92a2fa1eacf914cb7d40fea5",
+        "parentId": "0aba69e3f2be27abd336b3b0",
+        "slotId": "mod_barrel"
+      },
+      {
+        "_id": "f3e988322a663c5f68ed28d4",
+        "_tpl": "2de136b8b0c61bfa73ac765b",
+        "parentId": "0aba69e3f2be27abd336b3b0",
+        "slotId": "mod_magazine"
+      },
+      {
+        "_id": "cf90ae2e7268091a92fe74aa",
+        "_tpl": "92a2fa1eacf914cb7d40fea5",
+        "parentId": "hideout",
+        "slotId": "hideout",
+        "upd": {
+          "StackObjectsCount": 999999,
+          "UnlimitedCount": true
+        }
+      },
+      {
+        "_id": "7f2434faa953d475f3ac97b7",
+        "_tpl": "2de136b8b0c61bfa73ac765b",
+        "parentId": "hideout",
+        "slotId": "hideout",
+        "upd": {
+          "StackObjectsCount": 999999,
+          "UnlimitedCount": true
+        }
+      }
+    ],
+    "barter_scheme": {
+      "0aba69e3f2be27abd336b3b0": [
+        [
+          {
+            "count": 18000,
+            "_tpl": "5449016a4bdc2d6f028b456f"
+          }
+        ]
+      ],
+      "cf90ae2e7268091a92fe74aa": [
+        [
+          {
+            "count": 2800,
+            "_tpl": "5449016a4bdc2d6f028b456f"
+          }
+        ]
+      ],
+      "7f2434faa953d475f3ac97b7": [
+        [
+          {
+            "count": 2200,
+            "_tpl": "5449016a4bdc2d6f028b456f"
+          }
+        ]
+      ]
+    },
+    "loyal_level_items": {
+      "0aba69e3f2be27abd336b3b0": 1,
+      "cf90ae2e7268091a92fe74aa": 1,
+      "7f2434faa953d475f3ac97b7": 1
+    }
+  }
+}

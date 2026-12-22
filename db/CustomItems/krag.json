@@ -1,0 +1,177 @@
+{
+  "ca85352495d75cbdeeec7bf2": {
+    "itemTplToClone": "5bfea6e90db834001b7347f3",
+    "parentId": "5447b6254bdc2dc3278b4568",
+    "handbookParentId": "5b5f798886f77447ed5636b5",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "assets/content/weapons/krag/weapon_springfield_m1892_krag_container.bundle",
+        "rcid": ""
+      },
+      "Weight": 3.85,
+      "Width": 6,
+      "Height": 1,
+      "ExtraSizeLeft": 0,
+      "ExtraSizeRight": 0,
+      "ExtraSizeUp": 0,
+      "ExtraSizeDown": 0,
+      "Ergonomics": 36,
+      "RecoilForceUp": 178,
+      "RecoilForceBack": 400,
+      "CenterOfImpact": 0.045,
+      "Velocity": 6.0,
+      "IronSightRange": 100,
+      "SightingRange": 500,
+      "weapFireType": [
+        "single"
+      ],
+      "ReloadMode": "InternalMagazine",
+      "BoltAction": true,
+      "isBoltCatch": true,
+      "isChamberLoad": true,
+      "MustBoltBeOpennedForInternalReload": true,
+      "MustBoltBeOpennedForExternalReload": false,
+      "ammoCaliber": "Caliber762x63",
+      "defAmmo": "472d144a8b50fcd4a23b484f",
+      "defMagType": "618cb79a66bc9700b012ad4a",
+      "Chambers": [
+        {
+          "_id": "9558a310aabe40a6f1421eab",
+          "_mergeSlotWithChildren": false,
+          "_name": "patron_in_weapon",
+          "_parent": "ca85352495d75cbdeeec7bf2",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "472d144a8b50fcd4a23b484f",
+                  "9b75fda339030986366d60a0",
+                  "08c9452dddd67cd307a232cb"
+                ]
+              }
+            ]
+          },
+          "_proto": "55d4af244bdc2d962f8b4571",
+          "_required": false
+        }
+      ],
+      "Slots": [
+        {
+          "_id": "364cca29f685f1c6a733c2a9",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_magazine",
+          "_parent": "ca85352495d75cbdeeec7bf2",
+          "_props": {
+            "filters": [
+              {
+                "AnimationIndex": 0,
+                "Filter": [
+                  "618cb79a66bc9700b012ad4a"
+                ],
+                "locked": true
+              }
+            ]
+          },
+          "_proto": "55d30c394bdc2dae468b4577",
+          "_required": true
+        }
+      ],
+      "ConflictingItems": []
+    },
+    "locales": {
+      "en": {
+        "name": "Springfield M1892 Krag .30-06 bolt-action rifle",
+        "shortName": "Krag",
+        "description": "A bolt-action rifle designed by the Norwegians Ole Krag and Erik Jørgensen and adopted by the U.S. Army in 1892 as its first smokeless-powder repeater; it saw service in the Spanish-American War. The horizontal five-round magazine is loaded through a hinged gate on the right side of the receiver: open it, drop in loose rounds one at a time and close it, all with the bolt shut and a round in the chamber. The action is famously smooth, but there are no stripper clips and the bolt locks on a single lug. This one was rechambered from the original .30-40 Krag to .30-06 Springfield by some unknown gunsmith, more power than the old receiver was made for."
+      },
+      "po": {
+        "name": "Fuzil de ferrolho Springfield M1892 Krag .30-06",
+        "shortName": "Krag",
+        "description": "Um fuzil de ferrolho projetado pelos noruegueses Ole Krag e Erik Jørgensen e adotado pelo Exército dos EUA em 1892 como seu primeiro fuzil de repetição de pólvora sem fumaça; serviu na Guerra Hispano-Americana. O carregador horizontal de cinco cartuchos é abastecido por uma portinhola articulada no lado direito do receptor: abre-se, soltam-se os cartuchos um a um e fecha-se, tudo com o ferrolho fechado e um cartucho na câmara. O mecanismo é famoso pela suavidade, mas não há carregadores de lâmina e o ferrolho trava em um único ressalto. Este exemplar foi recamarado do .30-40 Krag original para o .30-06 Springfield por algum armeiro desconhecido, com mais potência do que o velho receptor foi feito para suportar."
+      },
+      "ru": {
+        "name": "Магазинная винтовка Springfield M1892 Krag .30-06",
+        "shortName": "Krag",
+        "description": "Магазинная винтовка с продольно-скользящим затвором, созданная норвежцами Оле Крагом и Эриком Йоргенсеном и принятая на вооружение армии США в 1892 году как её первая магазинная винтовка под бездымный порох; участвовала в Испано-американской войне. Горизонтальный магазин на пять патронов заряжается через откидную крышку с правой стороны ствольной коробки: её открывают, по одному закладывают россыпные патроны и закрывают, причём затвор закрыт, а патрон находится в патроннике. Ход затвора славится плавностью, но обойм для быстрого снаряжения нет, а затвор запирается на один боевой упор. Эта винтовка была перекамерована неизвестным оружейником с оригинального .30-40 Krag под .30-06 Springfield: мощность выше, чем старая ствольная коробка рассчитана выдержать."
+      }
+    },
+    "fleaPriceRoubles": 40000,
+    "handbookPriceRoubles": 34000,
+    "addtoInventorySlots": [
+      "FirstPrimaryWeapon",
+      "SecondPrimaryWeapon"
+    ],
+    "addtoBots": false,
+    "addtoTraders": false,
+    "addtoSecureFilters": false
+  },
+  "618cb79a66bc9700b012ad4a": {
+    "itemTplToClone": "5ae0973a5acfc4001562206c",
+    "parentId": "5448bc234bdc2d3c308b4569",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "assets/content/items/mods/magazines/mag_springfield_m1892_krag_762x63_5.bundle",
+        "rcid": ""
+      },
+      "Width": 1,
+      "Height": 1,
+      "Weight": 0.0,
+      "Ergonomics": 0,
+      "LoadUnloadModifier": 0,
+      "CheckTimeModifier": 0,
+      "MalfunctionChance": 0.0,
+      "magAnimationIndex": 0,
+      "ReloadMagType": "InternalMagazine",
+      "VisibleAmmoRangesString": "1-5",
+      "Cartridges": [
+        {
+          "_id": "f507a2be1fdadbdadff7bc0b",
+          "_max_count": 5,
+          "_name": "cartridges",
+          "_parent": "618cb79a66bc9700b012ad4a",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "472d144a8b50fcd4a23b484f",
+                  "9b75fda339030986366d60a0",
+                  "08c9452dddd67cd307a232cb"
+                ]
+              }
+            ]
+          },
+          "_proto": "5748538b2459770af276a261"
+        }
+      ],
+      "ConflictingItems": [],
+      "CanSellOnRagfair": false,
+      "RaidModdable": false,
+      "ToolModdable": false
+    },
+    "locales": {
+      "en": {
+        "name": "Krag internal 5-round magazine",
+        "shortName": "Krag 5rd",
+        "description": "The horizontal internal magazine of the Springfield M1892 Krag. Holds five .30-06 rounds side by side, pushed toward the bolt by a spring follower. Loaded one round at a time through the gate on the right side of the receiver. Part of the rifle."
+      },
+      "po": {
+        "name": "Carregador interno de 5 cartuchos do Krag",
+        "shortName": "Krag 5",
+        "description": "O carregador interno horizontal do Springfield M1892 Krag. Comporta cinco cartuchos .30-06 lado a lado, empurrados para o ferrolho por uma mola. Abastecido um cartucho por vez pela portinhola no lado direito do receptor. Faz parte do fuzil."
+      },
+      "ru": {
+        "name": "Встроенный магазин Krag на 5 патронов",
+        "shortName": "Krag 5",
+        "description": "Горизонтальный встроенный магазин Springfield M1892 Krag. Вмещает пять патронов .30-06 в ряд, подаваемых к затвору пружиной. Заряжается по одному патрону через крышку с правой стороны ствольной коробки. Неотъемлемая часть винтовки."
+      }
+    },
+    "fleaPriceRoubles": 1000,
+    "handbookPriceRoubles": 1000,
+    "addtoBots": false,
+    "addtoTraders": false,
+    "addtoSecureFilters": false
+  }
+}

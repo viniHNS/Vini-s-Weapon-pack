@@ -1,0 +1,165 @@
+{
+  "d0a27809ae994a98f572c76f": {
+    "itemTplToClone": "5a7ae0c351dfba0017554310",
+    "parentId": "5447b5cf4bdc2d65278b4567",
+    "handbookParentId": "5b5f792486f77447ed5636b3",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "weapon_pfannl_kolibri_27x9_container.bundle",
+        "rcid": ""
+      },
+      "ExaminedByDefault": true,
+      "BackgroundColor": "black",
+      "Slots": [
+        {
+          "_id": "f9badfe9d19b73efeb2600b0",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_magazine",
+          "_parent": "d0a27809ae994a98f572c76f",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "698d3b4e2173abedacfb506f"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c394bdc2dae468b4577",
+          "_required": false
+        }
+      ],
+      "Chambers": [
+        {
+          "_id": "acbdff9c7307d15915b7bd6f",
+          "_mergeSlotWithChildren": false,
+          "_name": "patron_in_weapon",
+          "_parent": "d0a27809ae994a98f572c76f",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "fbb7603c63bd078f0aeff061",
+                  "dccc8bc84e345075746d7829"
+                ]
+              }
+            ]
+          },
+          "_proto": "55d4af244bdc2d962f8b4571",
+          "_required": false
+        }
+      ],
+      "ConflictingItems": [],
+      "Weight": 0.2,
+      "Width": 1,
+      "Height": 1,
+      "Ergonomics": 85,
+      "RecoilForceUp": 150,
+      "RecoilForceBack": 130,
+      "RecolDispersion": 6,
+      "CameraSnap": 5,
+      "CenterOfImpact": 1.0,
+      "Velocity": 0,
+      "DeviationMax": 11,
+      "SightingRange": 25,
+      "isBoltCatch": false,
+      "AllowJam": false,
+      "AllowFeed": false,
+      "AllowMisfire": false,
+      "AllowSlide": false,
+      "AllowOverheat": false,
+      "BaseMalfunctionChance": 0,
+      "ammoCaliber": "Caliber27x9",
+      "defAmmo": "fbb7603c63bd078f0aeff061",
+      "defMagType": "698d3b4e2173abedacfb506f",
+      "weapFireType": [
+        "single"
+      ],
+      "RarityPvE": "Rare"
+    },
+    "fleaPriceRoubles": 6000,
+    "handbookPriceRoubles": 6000,
+    "addtoBots": false,
+    "addtoTraders": false,
+    "addtoSecureFilters": false,
+    "locales": {
+      "en": {
+        "name": "Pfannl Kolibri 2mm pistol",
+        "shortName": "Kolibri",
+        "description": "The Kolibri (\"hummingbird\") was designed by the Austrian watchmaker Franz Pfannl and sold by Georg Grabner from 1914 as a vest-pocket defence pistol. At 70 mm long it is one of the smallest centrefire pistols ever made: a simple blowback with a smoothbore barrel, a six-round magazine released by a catch at the heel of the grip and a manual safety on the right side. Its 2mm cartridge pushes a 0.2 gram bullet at about 200 m/s, which is why only about a thousand were sold. Nobody will notice you carrying it, and nobody will be very worried when you draw it."
+      },
+      "po": {
+        "name": "Pistola Pfannl Kolibri 2mm",
+        "shortName": "Kolibri",
+        "description": "A Kolibri (\"beija-flor\") foi projetada pelo relojoeiro austríaco Franz Pfannl e vendida por Georg Grabner a partir de 1914 como pistola de bolso para defesa pessoal. Com 70 mm de comprimento, é uma das menores pistolas de fogo central já feitas: blowback simples, cano de alma lisa, carregador de seis cartuchos solto por um retém no talão do punho e trava manual do lado direito. O cartucho de 2 mm lança um projétil de 0,2 grama a cerca de 200 m/s, e por isso só cerca de mil foram vendidas. Ninguém vai notar que você a carrega, e ninguém vai se preocupar muito quando você sacá-la."
+      },
+      "ru": {
+        "name": "Пистолет Pfannl Kolibri 2мм",
+        "shortName": "Kolibri",
+        "description": "Kolibri («колибри») сконструировал австрийский часовщик Франц Пфаннль, а с 1914 года его продавал Георг Грабнер как карманный пистолет для самообороны. При длине 70 мм это один из самых маленьких пистолетов центрального воспламенения: простой свободный затвор, гладкий ствол, магазин на шесть патронов с защёлкой в основании рукояти и ручной предохранитель справа. Патрон 2 мм разгоняет пулю массой 0,2 грамма примерно до 200 м/с, поэтому было продано всего около тысячи штук. Никто не заметит, что он у вас есть, и никто особенно не испугается, когда вы его достанете."
+      }
+    }
+  },
+  "698d3b4e2173abedacfb506f": {
+    "itemTplToClone": "5a718b548dc32e000d46d262",
+    "parentId": "5448bc234bdc2d3c308b4569",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "mag_pfannl_kolibri_27x9_6.bundle",
+        "rcid": ""
+      },
+      "ExaminedByDefault": true,
+      "Cartridges": [
+        {
+          "_id": "8a6b7818a9ec58668d918c0e",
+          "_max_count": 6,
+          "_name": "cartridges",
+          "_parent": "698d3b4e2173abedacfb506f",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "fbb7603c63bd078f0aeff061",
+                  "dccc8bc84e345075746d7829"
+                ]
+              }
+            ]
+          },
+          "_proto": "5748538b2459770af276a261"
+        }
+      ],
+      "Weight": 0.02,
+      "Width": 1,
+      "Height": 1,
+      "Ergonomics": 0,
+      "LoadUnloadModifier": 15,
+      "CheckTimeModifier": 0,
+      "MalfunctionChance": 0,
+      "magAnimationIndex": 0
+    },
+    "fleaPriceRoubles": 900,
+    "handbookPriceRoubles": 900,
+    "addtoBots": false,
+    "addtoTraders": false,
+    "addtoSecureFilters": false,
+    "locales": {
+      "en": {
+        "name": "Kolibri 2mm 6-round magazine",
+        "shortName": "Kolibri 6",
+        "description": "A six-round single-stack magazine for the Kolibri pistol. Filling it with 2mm cartridges is a test of patience and eyesight."
+      },
+      "po": {
+        "name": "Carregador de 6 cartuchos 2mm para Kolibri",
+        "shortName": "Kolibri 6",
+        "description": "Carregador de fila simples com seis cartuchos para a pistola Kolibri. Municiá-lo com cartuchos de 2 mm é um teste de paciência e de vista."
+      },
+      "ru": {
+        "name": "Магазин на 6 патронов 2мм для Kolibri",
+        "shortName": "Kolibri 6",
+        "description": "Однорядный магазин на шесть патронов для пистолета Kolibri. Снаряжать его патронами 2 мм — испытание для терпения и зрения."
+      }
+    }
+  }
+}

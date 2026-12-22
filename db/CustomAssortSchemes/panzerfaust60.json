@@ -1,0 +1,44 @@
+{
+  "54cb50c76803fa8b248b4571": {
+    "items": [
+      {
+        "_id": "268befc2281d63f9ef7be6ea",
+        "_tpl": "49da5963270fbce0e58be6cf",
+        "parentId": "hideout",
+        "slotId": "hideout",
+        "upd": {
+          "UnlimitedCount": true,
+          "StackObjectsCount": 999999,
+          "BuyRestrictionMax": 1,
+          "BuyRestrictionCurrent": 0,
+          "Repairable": {
+            "Durability": 100,
+            "MaxDurability": 100
+          },
+          "FireMode": {
+            "FireMode": "single"
+          }
+        }
+      },
+      {
+        "_id": "2214bc14abd1c5ecd82f79d1",
+        "_tpl": "ab0d9be6efb7e882064ecb4e",
+        "parentId": "268befc2281d63f9ef7be6ea",
+        "slotId": "patron_in_weapon"
+      }
+    ],
+    "barter_scheme": {
+      "268befc2281d63f9ef7be6ea": [
+        [
+          {
+            "count": 120000,
+            "_tpl": "5449016a4bdc2d6f028b456f"
+          }
+        ]
+      ]
+    },
+    "loyal_level_items": {
+      "268befc2281d63f9ef7be6ea": 3
+    }
+  }
+}

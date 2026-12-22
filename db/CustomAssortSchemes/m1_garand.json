@@ -1,0 +1,128 @@
+{
+  "5935c25fb3acc3127c3d8cd9": {
+    "items": [
+      {
+        "_id": "17fba1db341bd48def0c0d28",
+        "_tpl": "faec7bebaa64bf8f5ff33dfb",
+        "parentId": "hideout",
+        "slotId": "hideout",
+        "upd": {
+          "UnlimitedCount": true,
+          "StackObjectsCount": 999999,
+          "BuyRestrictionMax": 2,
+          "BuyRestrictionCurrent": 0,
+          "Repairable": {
+            "Durability": 100,
+            "MaxDurability": 100
+          },
+          "FireMode": {
+            "FireMode": "single"
+          }
+        }
+      },
+      {
+        "_id": "d6c77c33e318429b554c020e",
+        "_tpl": "44f04a83ba37f6ce03afe8c5",
+        "parentId": "17fba1db341bd48def0c0d28",
+        "slotId": "mod_magazine"
+      },
+      {
+        "_id": "b7a21494aea9dd83361ca465",
+        "_tpl": "44f04a83ba37f6ce03afe8c5",
+        "parentId": "hideout",
+        "slotId": "hideout",
+        "upd": {
+          "UnlimitedCount": true,
+          "StackObjectsCount": 999999,
+          "BuyRestrictionMax": 12,
+          "BuyRestrictionCurrent": 0
+        }
+      },
+      {
+        "_id": "c6fcb759a1eeb5f7ade22a48",
+        "_tpl": "472d144a8b50fcd4a23b484f",
+        "parentId": "hideout",
+        "slotId": "hideout",
+        "upd": {
+          "UnlimitedCount": true,
+          "StackObjectsCount": 999999,
+          "BuyRestrictionMax": 120,
+          "BuyRestrictionCurrent": 0
+        }
+      },
+      {
+        "_id": "15dfbca8d3ccee521828f5ad",
+        "_tpl": "9b75fda339030986366d60a0",
+        "parentId": "hideout",
+        "slotId": "hideout",
+        "upd": {
+          "UnlimitedCount": true,
+          "StackObjectsCount": 999999,
+          "BuyRestrictionMax": 60,
+          "BuyRestrictionCurrent": 0
+        }
+      },
+      {
+        "_id": "8117212c36b5f04b5f83890b",
+        "_tpl": "08c9452dddd67cd307a232cb",
+        "parentId": "hideout",
+        "slotId": "hideout",
+        "upd": {
+          "UnlimitedCount": true,
+          "StackObjectsCount": 999999,
+          "BuyRestrictionMax": 200,
+          "BuyRestrictionCurrent": 0
+        }
+      }
+    ],
+    "barter_scheme": {
+      "17fba1db341bd48def0c0d28": [
+        [
+          {
+            "count": 440,
+            "_tpl": "5696686a4bdc2da3298b456a"
+          }
+        ]
+      ],
+      "b7a21494aea9dd83361ca465": [
+        [
+          {
+            "count": 8,
+            "_tpl": "5696686a4bdc2da3298b456a"
+          }
+        ]
+      ],
+      "c6fcb759a1eeb5f7ade22a48": [
+        [
+          {
+            "count": 4.2,
+            "_tpl": "5696686a4bdc2da3298b456a"
+          }
+        ]
+      ],
+      "15dfbca8d3ccee521828f5ad": [
+        [
+          {
+            "count": 10.26,
+            "_tpl": "5696686a4bdc2da3298b456a"
+          }
+        ]
+      ],
+      "8117212c36b5f04b5f83890b": [
+        [
+          {
+            "count": 2.23,
+            "_tpl": "5696686a4bdc2da3298b456a"
+          }
+        ]
+      ]
+    },
+    "loyal_level_items": {
+      "17fba1db341bd48def0c0d28": 2,
+      "b7a21494aea9dd83361ca465": 2,
+      "c6fcb759a1eeb5f7ade22a48": 2,
+      "15dfbca8d3ccee521828f5ad": 3,
+      "8117212c36b5f04b5f83890b": 2
+    }
+  }
+}

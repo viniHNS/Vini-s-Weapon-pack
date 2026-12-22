@@ -1,0 +1,248 @@
+{
+  "eee4a4b7a1855af76e1dfcf4": {
+    "itemTplToClone": "571a12c42459771f627b58a0",
+    "parentId": "5447b5cf4bdc2d65278b4567",
+    "handbookParentId": "5b5f792486f77447ed5636b3",
+    "overrideProperties": {
+      "ExaminedByDefault": true,
+      "Prefab": {
+        "path": "assets/content/weapons/c96/weapon_mauser_c96_9x19_container.bundle",
+        "rcid": ""
+      },
+      "BackgroundColor": "black",
+      "Weight": 1.17,
+      "Width": 2,
+      "Height": 1,
+      "Ergonomics": 65,
+      "RecoilForceUp": 400,
+      "RecoilForceBack": 280,
+      "RecolDispersion": 12,
+      "CameraSnap": 5,
+      "CenterOfImpact": 0.27,
+      "Velocity": -0.8,
+      "IronSightRange": 50,
+      "SightingRange": 200,
+      "SingleFireRate": 450,
+      "BaseMalfunctionChance": 0.2277,
+      "OperatingResource": 2600,
+      "RepairCost": 40,
+      "weapClass": "pistol",
+      "weapUseType": "secondary",
+      "weapFireType": [
+        "single"
+      ],
+      "ReloadMode": "InternalMagazine",
+      "MustBoltBeOpennedForInternalReload": true,
+      "MustBoltBeOpennedForExternalReload": false,
+      "isBoltCatch": true,
+      "isChamberLoad": true,
+      "isFastReload": false,
+      "CanUnloadAmmoByPlayer": true,
+      "CanSellOnRagfair": true,
+      "RarityPvE": "Rare",
+      "ammoCaliber": "Caliber9x19PARA",
+      "defAmmo": "56d59d3ad2720bdb418b4577",
+      "defMagType": "2125e4c53ef7ef84dc775304",
+      "Chambers": [
+        {
+          "_id": "da65ed0fe04928d2a4370b11",
+          "_mergeSlotWithChildren": false,
+          "_name": "patron_in_weapon",
+          "_parent": "eee4a4b7a1855af76e1dfcf4",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5efb0da7a29a85116f6ea05f",
+                  "5c3df7d588a4501f290594e5",
+                  "58864a4f2459770fcc257101",
+                  "56d59d3ad2720bdb418b4577",
+                  "5c925fa22e221601da359b7b",
+                  "5a3c16fe86f77452b62de32a",
+                  "5efb0e16aeb21837e749c7ff",
+                  "5c0d56a986f774449d5de529",
+                  "64b7bbb74b75259c590fa897"
+                ]
+              }
+            ]
+          },
+          "_proto": "55d4af244bdc2d962f8b4571",
+          "_required": false
+        }
+      ],
+      "Slots": [
+        {
+          "_id": "c20d689dfb1e43df4487d414",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_magazine",
+          "_parent": "eee4a4b7a1855af76e1dfcf4",
+          "_props": {
+            "filters": [
+              {
+                "AnimationIndex": -1,
+                "Filter": [
+                  "2125e4c53ef7ef84dc775304"
+                ],
+                "locked": true
+              }
+            ]
+          },
+          "_proto": "55d30c394bdc2dae468b4577",
+          "_required": true
+        },
+        {
+          "_id": "7f71d9c85a3def127c433566",
+          "_mergeSlotWithChildren": false,
+          "_name": "mod_stock",
+          "_parent": "eee4a4b7a1855af76e1dfcf4",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "fabaec22304a48dd53b58020"
+                ],
+                "Shift": 0
+              }
+            ]
+          },
+          "_proto": "55d30c4c4bdc2db4468b457e",
+          "_required": false
+        }
+      ],
+      "ConflictingItems": []
+    },
+    "locales": {
+      "en": {
+        "name": "Mauser C96 M1916 \"Red 9\" 9x19 pistol",
+        "shortName": "C96 Red 9",
+        "description": "The Mauser C96 \"Broomhandle\", designed by the Feederle brothers and built by Mauser from 1896 until the late 1930s. In 1916 the Prussian army, short of P08 Lugers, ordered about 150,000 of them in 9x19 Parabellum; a large 9 was burned into the grips and painted red so that nobody would load them with 7.63 mm rounds, hence the name \"Red 9\". The magazine is fixed in front of the trigger guard and is loaded from the top through the open action, one round at a time or from a 10-round stripper clip; after the last shot the follower holds the bolt open. Long 140 mm barrel, a tangent rear sight and a hollow wooden holster that doubles as a shoulder stock."
+      },
+      "po": {
+        "name": "Pistola Mauser C96 M1916 \"Red 9\" 9x19",
+        "shortName": "C96 Red 9",
+        "description": "A Mauser C96 \"Broomhandle\", projetada pelos irmãos Feederle e fabricada pela Mauser de 1896 até o fim dos anos 1930. Em 1916, sem Lugers P08 suficientes, o exército prussiano encomendou cerca de 150 mil em 9x19 Parabellum; um grande 9 foi gravado a fogo nas placas do punho e pintado de vermelho para que ninguém as carregasse com balas de 7,63 mm, daí o nome \"Red 9\". O carregador é fixo, à frente do guarda-mato, e se carrega por cima com a ação aberta, uma bala de cada vez ou com um pente de 10; depois do último tiro o transportador segura o ferrolho aberto. Cano longo de 140 mm, alça tangente e um coldre de madeira oco que vira coronha."
+      },
+      "ru": {
+        "name": "Пистолет Mauser C96 M1916 «Red 9» 9x19",
+        "shortName": "C96 Red 9",
+        "description": "Mauser C96, прозванный «метлой» (Broomhandle), создан братьями Федерле и выпускался фирмой Mauser с 1896 года до конца 1930-х. В 1916 году прусская армия, которой не хватало пистолетов P08, заказала около 150 000 таких пистолетов под патрон 9x19 Parabellum; на щёчках рукоятки выжигали крупную цифру 9 и закрашивали её красным, чтобы их не снаряжали патронами 7,63 мм, — отсюда название «Red 9». Магазин несъёмный, перед спусковой скобой, снаряжается сверху при открытом затворе, по одному патрону или из обоймы на 10; после последнего выстрела податчик держит затвор открытым. Длинный ствол 140 мм, секторный прицел и полая деревянная кобура, которая служит прикладом."
+      }
+    },
+    "fleaPriceRoubles": 19000,
+    "handbookPriceRoubles": 15000,
+    "addtoBots": false,
+    "addtoTraders": false,
+    "addtoSecureFilters": false
+  },
+  "2125e4c53ef7ef84dc775304": {
+    "itemTplToClone": "587df3a12459772c28142567",
+    "parentId": "5448bc234bdc2d3c308b4569",
+    "handbookParentId": "5b5f754a86f774094242f19b",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "assets/content/items/mods/magazines/mag_mauser_c96_9x19_10.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.0,
+      "Ergonomics": 0,
+      "Width": 1,
+      "Height": 1,
+      "ItemSound": "mag_metal",
+      "CanSellOnRagfair": false,
+      "VisibleAmmoRangesString": "1-3",
+      "Cartridges": [
+        {
+          "_id": "d4aeb9a705c381ed68dd1c39",
+          "_max_count": 10,
+          "_name": "cartridges",
+          "_parent": "2125e4c53ef7ef84dc775304",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "5efb0da7a29a85116f6ea05f",
+                  "5c3df7d588a4501f290594e5",
+                  "58864a4f2459770fcc257101",
+                  "56d59d3ad2720bdb418b4577",
+                  "5c925fa22e221601da359b7b",
+                  "5a3c16fe86f77452b62de32a",
+                  "5efb0e16aeb21837e749c7ff",
+                  "5c0d56a986f774449d5de529",
+                  "64b7bbb74b75259c590fa897"
+                ]
+              }
+            ]
+          },
+          "_proto": "5748538b2459770af276a261"
+        }
+      ]
+    },
+    "locales": {
+      "en": {
+        "name": "Mauser C96 9x19 10-round fixed magazine",
+        "shortName": "C96",
+        "description": "The C96 magazine is part of the frame. With the bolt open it is filled from the top, pressing the rounds down one by one or from a stripper clip."
+      },
+      "po": {
+        "name": "Carregador fixo de 10 tiros 9x19 da Mauser C96",
+        "shortName": "C96",
+        "description": "O carregador da C96 faz parte da armação. Com o ferrolho aberto, ele se enche por cima, empurrando as balas para baixo uma a uma ou a partir de um pente."
+      },
+      "ru": {
+        "name": "Несъёмный магазин на 10 патронов 9x19 для Mauser C96",
+        "shortName": "C96",
+        "description": "Магазин C96 — часть рамки. При открытом затворе снаряжается сверху: патроны вдавливаются по одному или из обоймы."
+      }
+    },
+    "fleaPriceRoubles": 1000,
+    "handbookPriceRoubles": 1000,
+    "addtoBots": false,
+    "addtoTraders": false,
+    "addtoSecureFilters": false
+  },
+  "fabaec22304a48dd53b58020": {
+    "itemTplToClone": "5d1c702ad7ad1a632267f429",
+    "parentId": "55818a594bdc2db9688b456a",
+    "handbookParentId": "5b5f757486f774093e6cb507",
+    "overrideProperties": {
+      "Prefab": {
+        "path": "assets/content/items/mods/stocks/stock_mauser_c96_holster.bundle",
+        "rcid": ""
+      },
+      "Weight": 0.42,
+      "Ergonomics": 0,
+      "Recoil": -25,
+      "Width": 3,
+      "Height": 1,
+      "ExtraSizeRight": 2,
+      "ItemSound": "mod",
+      "BackgroundColor": "blue",
+      "HasShoulderContact": true,
+      "CanSellOnRagfair": true,
+      "RarityPvE": "Rare",
+      "ConflictingItems": []
+    },
+    "locales": {
+      "en": {
+        "name": "Mauser C96 wooden holster stock",
+        "shortName": "C96 holster",
+        "description": "Hollow walnut holster for the C96 with a steel fitting at the heel. With the lid closed it slides into the slot at the back of the grip and turns the pistol into a small carbine."
+      },
+      "po": {
+        "name": "Coronha-coldre de madeira da Mauser C96",
+        "shortName": "Coldre C96",
+        "description": "Coldre oco de nogueira da C96, com ferragem de aço no calcanhar. Com a tampa fechada, encaixa na ranhura atrás do punho e transforma a pistola numa pequena carabina."
+      },
+      "ru": {
+        "name": "Деревянная кобура-приклад Mauser C96",
+        "shortName": "Кобура C96",
+        "description": "Полая ореховая кобура для C96 со стальной оковкой на тыльнике. С закрытой крышкой вставляется в паз на тыльной стороне рукоятки и превращает пистолет в небольшой карабин."
+      }
+    },
+    "fleaPriceRoubles": 11000,
+    "handbookPriceRoubles": 7500,
+    "addtoBots": false,
+    "addtoTraders": false,
+    "addtoSecureFilters": false
+  }
+}

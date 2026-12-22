@@ -1,0 +1,49 @@
+{
+  "eab013565657723e4a1ab1f5": {
+    "_id": "eab013565657723e4a1ab1f5",
+    "_type": "Preset",
+    "_changeWeaponName": false,
+    "_name": "Md. 98 Default",
+    "_encyclopedia": "475d31e4cee9c98fa6bd5221",
+    "_parent": "3597a3abb3a234c8348ecf6c",
+    "_items": [
+      {
+        "_id": "3597a3abb3a234c8348ecf6c",
+        "_tpl": "475d31e4cee9c98fa6bd5221",
+        "upd": {
+          "Repairable": {
+            "Durability": 100,
+            "MaxDurability": 100
+          },
+          "FireMode": {
+            "FireMode": "single"
+          }
+        }
+      },
+      {
+        "_id": "a2821b4c97e680da45964968",
+        "_tpl": "50fd08faa838eda3c9b60434",
+        "parentId": "3597a3abb3a234c8348ecf6c",
+        "slotId": "mod_magazine"
+      },
+      {
+        "_id": "ab54fae65323455c81529528",
+        "_tpl": "5a17fc70fcdbcb0176308b3d",
+        "parentId": "3597a3abb3a234c8348ecf6c",
+        "slotId": "mod_pistol_grip"
+      },
+      {
+        "_id": "485afd515dcd37b1b5b4b16e",
+        "_tpl": "5aba62f8d8ce87001943946b",
+        "parentId": "3597a3abb3a234c8348ecf6c",
+        "slotId": "mod_sight_front"
+      },
+      {
+        "_id": "913f2c5ad79c7a0e5b3052cc",
+        "_tpl": "5aba637ad8ce87001773e17f",
+        "parentId": "3597a3abb3a234c8348ecf6c",
+        "slotId": "mod_sight_rear"
+      }
+    ]
+  }
+}
